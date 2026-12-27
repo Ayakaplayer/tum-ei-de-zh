@@ -83337,7 +83337,7 @@ Stromschnelle	Stromschnellen	课程基础词汇	急流，湍滩		die
 Tiefschlag	Tiefschläge	课程基础词汇	（拳击）低击犯规；沉重打击	Tiefschlags|Tiefschlages|Tiefschlägen	der
 Trittstufe	Trittstufen	课程与技术	（楼梯）踏步，踏板		die
 Schnellschluss	Schnellschlüsse	电能技术	（汽轮机）紧急停机，快速关断	Schnellschlusses|Schnellschlüssen	der
-L'Hospitalsche Regel	L'Hospitalsche Regeln	分析	洛必达法则：0/0 或 ∞/∞ 型极限可改求导数之比的极限。前提是两函数在该点附近可导，分母的导数不为零，且导数之比的极限存在（或为 ±∞）	L'Hospitalschen Regel|L'Hospitalscher Regel|L'Hospitalschen Regeln|L'Hospitalscher Regeln	die
+L'Hospitalsche Regel	L'Hospitalsche Regeln	分析	洛必达法则：0/0 或 ∞/∞ 型极限可改求导数之比的极限。前提是在极限点附近（该点本身除外）两函数可导、分母的导数不为零，且导数之比有极限（含 ±∞）	L'Hospitalschen Regel|L'Hospitalscher Regel|L'Hospitalschen Regeln|L'Hospitalscher Regeln	die
 beschränkte Funktion	beschränkte Funktionen	分析	有界函数	beschränkten Funktion|beschränkter Funktion|beschränkten Funktionen|beschränkter Funktionen	die
 konstante Funktion	konstante Funktionen	分析	常值函数	konstanten Funktion|konstanter Funktion|konstanten Funktionen|konstanter Funktionen	die
 Dirichlet-Funktion	Dirichlet-Funktionen	分析	狄利克雷函数，有理点取 1、无理点取 0，黎曼不可积		die
