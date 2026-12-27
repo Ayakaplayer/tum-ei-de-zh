@@ -1066,7 +1066,7 @@ Prüfsumme	Prüfsummen	数字技术	校验和（用于检查传输错误的附�
 Hamming-Distanz	Hamming-Distanzen	数字技术	汉明距离（两个等长码字中不同位的个数）		die
 Ripple-Carry-Addierer	Ripple-Carry-Addierer	数字技术	行波进位加法器（进位逐级传递）	Ripple-Carry-Addierers|Ripple-Carry-Adder|Ripple-Carry-Adders	der
 Carry-Look-Ahead-Addierer	Carry-Look-Ahead-Addierer	数字技术	超前进位加法器（由产生和传播信号并行计算各位进位）	Carry-Look-Ahead-Addierers	der
-Carry-Look-Ahead-Schaltung	Carry-Look-Ahead-Schaltungen	数字技术	超前进位电路（由输入直接算出各位进位）		die
+Carry-Look-Ahead-Schaltung	Carry-Look-Ahead-Schaltungen	数字技术	超前进位电路（由输入直接算出各位进位）	Carry-Lookahead-Schaltung|Carry-Lookahead-Schaltungen	die
 Addierwerk	Addierwerke	数字技术	加法单元	Addierwerks|Addierwerkes	das
 Summenausgang	Summenausgänge	数字技术	和输出端	Summenausgangs|Summenausganges	der
 Übertragsausgang	Übertragsausgänge	数字技术	进位输出端	Übertragsausgangs|Übertragsausganges|Carryausgang|Carryausgangs|Carryausganges|Carryausgänge|Carryausgängen	der
@@ -6440,7 +6440,7 @@ Set-Nummer	Set-Nummern	计算机技术	组号，标识缓存中的一个组	Setn
 Gleitkommarundungsmodus	Gleitkommarundungsmodi	计算机技术	浮点舍入模式，规定如何选取可表示的近似值	Gleitkomma-Rundungsmodus|Gleitkomma-Rundungsmodi	der
 Bit-Vergleicher	Bit-Vergleicher	数字技术	位比较器，比较两个输入位	Bit-Vergleichers	der
 Ripple-Carry-Schaltung	Ripple-Carry-Schaltungen	数字技术	行波进位电路，进位从低位逐级传到高位	Ripple-Carry	die
-Carry-Look-Ahead-Einheit	Carry-Look-Ahead-Einheiten	数字技术	超前进位单元，并行计算各位的进位	CLA-Einheit|CLA-Einheiten	die
+Carry-Look-Ahead-Einheit	Carry-Look-Ahead-Einheiten	数字技术	超前进位单元，并行计算各位的进位	CLA-Einheit|CLA-Einheiten|Carry-Lookahead-Einheit|Carry-Lookahead-Einheiten	die
 Gatterschwellspannung	Gatterschwellspannungen	数字技术	逻辑门的翻转阈值电压		die
 Summenlaufzeit	Summenlaufzeiten	数字技术	从输入变化到和位输出稳定所需的传播时间		die
 PWM-Signal	PWM-Signale	数字技术	脉宽调制信号	PWM-Signals	das
@@ -6461,7 +6461,7 @@ Unicode-Zeichensatz	Unicode-Zeichensätze	编程	Unicode 字符集	Unicode-Zeich
 Einzelzeichen	Einzelzeichen	编程	单个字符	Einzelzeichens	das
 Zeichenmenge	Zeichenmengen	编程	字符集合		die
 Shell-Prozess	Shell-Prozesse	计算机技术	命令解释器进程	Shell-Prozesses	der
-Propagate-Signal	Propagate-Signale	数字技术	进位传递信号，表示当前位或位组能否传递输入进位	Propagate-Signals	das
+Propagate-Signal	Propagate-Signale	数字技术	进位传递信号，表示当前位或位组能否传递输入进位	Propagate-Signals|Propagatesignal|Propagatesignale|Propagatesignalen|Propagatesignals	das
 Entprellschaltung	Entprellschaltungen	数字技术	消抖电路，消除机械开关触点抖动引起的多次跳变	Entprell-Schaltung|Entprell-Schaltungen	die
 Messschaltung	Messschaltungen	电路理论	测量电路		die
 Kernprimimplikat	Kernprimimplikate	数字技术	必要质蕴含式（覆盖了其他质蕴含式都覆盖不到的零点）	Kernprimimplikats|Kernprimimplikates	das
@@ -7036,7 +7036,7 @@ Dirac-Kamm	Dirac-Kämme	信号处理	狄拉克梳，冲激串（等间隔排列�
 Dirac-Stoß	Dirac-Stöße	信号处理	狄拉克冲激，单位冲激	Dirac-Stoßes	der
 Rechteckfunktion	Rechteckfunktionen	信号处理	矩形函数		die
 Dreiecksfunktion	Dreiecksfunktionen	信号处理	三角形函数		die
-Signumfunktion	Signumfunktionen	信号处理	符号函数（按自变量正、零、负取 1、0、−1）		die
+Signumfunktion	Signumfunktionen	信号处理	符号函数（按自变量正、零、负取 1、0、−1）	Signum-Funktion|Signum-Funktionen	die
 Rechteckschwingung	Rechteckschwingungen	信号处理	方波，矩形波		die
 Sägezahnschwingung	Sägezahnschwingungen	信号处理	锯齿波		die
 Sägezahnspannung	Sägezahnspannungen	信号处理	锯齿波电压		die
@@ -8997,12 +8997,12 @@ Aufmerksamkeitsmechanismus	Aufmerksamkeitsmechanismen	机器学习	注意力机�
 Trägheitsterm	Trägheitsterme	机器学习	动量项；惯性项	Trägheitsterms	der
 Kamerakalibrierung	Kamerakalibrierungen	机器学习	相机标定（确定相机内外参数和畸变）		die
 Bildsegmentierung	Bildsegmentierungen	机器学习	图像分割		die
-Wurzelknoten	Wurzelknoten	机器学习	根结点	Wurzelknotens	der
+Wurzelknoten	Wurzelknoten	机器学习	根结点	Wurzelknotens|Wurzel-Knoten|Wurzel-Knotens	der
 Trennfläche	Trennflächen	机器学习	分离面，决策面		die
 Distanzmaß	Distanzmaße	机器学习	距离度量	Distanzmaßes	das
 Ähnlichkeitsmaß	Ähnlichkeitsmaße	机器学习	相似性度量	Ähnlichkeitsmaßes	das
 Distanzmatrix	Distanzmatrizen	机器学习	距离矩阵		die
-Kernelfunktion	Kernelfunktionen	机器学习	核函数（直接计算高维特征空间内积的函数）		die
+Kernelfunktion	Kernelfunktionen	机器学习	核函数；操作系统内核提供的功能	Kernel-Funktion|Kernel-Funktionen	die
 Sigmoidfunktion	Sigmoidfunktionen	机器学习	S 形函数，Sigmoid 函数		die
 Fehlerquote	Fehlerquoten	机器学习	错误率		die
 Gewichtsänderung	Gewichtsänderungen	机器学习	权重变化量，权重更新；重量变化，体重变化		die
@@ -10189,7 +10189,7 @@ subnormale Zahl	subnormale Zahlen	计算机技术	次正规数（Subnormal Numbe
 implizite Eins	-	计算机技术	隐含 1，隐藏位	impliziten Eins|impliziter Eins	die
 Maschinengenauigkeit	-	计算机技术	机器精度		die
 NaN	NaNs	计算机技术	非数		
-Renormalisierung	Renormalisierungen	计算机技术	（浮点数）重新规格化		die
+Renormalisierung	Renormalisierungen	计算机技术	（浮点数）重新规格化	Re-Normalisierung|Re-Normalisierungen	die
 arithmetisches Schieben	-	计算机技术	算术移位	arithmetische Schieben|arithmetischem Schieben|arithmetischen Schieben|arithmetischen Schiebens	das
 logisches Schieben	-	计算机技术	逻辑移位	logische Schieben|logischem Schieben|logischen Schieben|logischen Schiebens	das
 höchstwertiges Bit	höchstwertige Bits	计算机技术	最高有效位（MSB）	höchstwertige Bit|höchstwertige Bits|höchstwertigem Bit|höchstwertigen Bit|höchstwertigen Bits|höchstwertiger Bits	das
@@ -11070,7 +11070,7 @@ Irrationalität	-	数学	无理性（不可公度性）；非理性		die
 Summenmenge	Summenmengen	线性代数	和集 A + B = {a + b | a ∈ A, b ∈ B}		die
 Produktmenge	Produktmengen	数学	笛卡尔积 A × B（两集合元素组成的全部有序对）		die
 Grenzwertdefinition	Grenzwertdefinitionen	分析	极限的定义（ε-N、ε-δ）		die
-Symmetrieeigenschaft	Symmetrieeigenschaften	数学	对称性质		die
+Symmetrieeigenschaft	Symmetrieeigenschaften	数学	对称性质	Symmetrie-Eigenschaft|Symmetrie-Eigenschaften	die
 Programm-Strukturierung	Programm-Strukturierungen	编程	程序结构化组织		die
 Abspeicherung	Abspeicherungen	计算机技术	存储，保存		die
 Spezifizierung	Spezifizierungen	编程	规格说明		die
@@ -11360,7 +11360,7 @@ Zugriffsadresse	Zugriffsadressen	计算机技术	访存目标有效地址		die
 Zeigeradresse	Zeigeradressen	编程	指针变量所存放的目标内存地址		die
 Textadresse	Textadressen	计算机技术	代码段（Text Segment）指令地址		die
 Einstiegspunkt	Einstiegspunkte	编程	入口点	Einstiegspunktes|Einstiegspunkts	der
-Computermodell	Computermodelle	计算机技术	计算机抽象体系结构模型	Computermodells	das
+Computermodell	Computermodelle	计算机技术	计算机抽象体系结构模型	Computermodells|Computer-Modell|Computer-Modelle|Computer-Modells|Computer-Modellen	das
 Simulator	Simulatoren	计算机技术	仿真器，模拟器	Simulators	der
 Computerprogramm	Computerprogramme	编程	计算机程序	Computerprogramms	das
 Benutzerprogramm	Benutzerprogramme	计算机技术	用户态应用程序	Benutzerprogramms	das
@@ -11373,7 +11373,7 @@ Startcode	Startcodes	编程	启动引导代码（Startup Code / crt0）		der
 Skriptdatei	Skriptdateien	编程	脚本文件		die
 System-Header-Datei	System-Header-Dateien	编程	系统标准头文件		die
 Programmierschnittstelle	Programmierschnittstellen	编程	应用程序编程接口（API）	API|APIs	die
-Befehlsschnittstelle	Befehlsschnittstellen	计算机技术	指令集接口；命令行接口		die
+Befehlsschnittstelle	Befehlsschnittstellen	计算机技术	指令集接口；命令行接口	Befehls-Schnittstelle|Befehls-Schnittstellen	die
 Anweisungsreihenfolge	Anweisungsreihenfolgen	编程	语句执行顺序		die
 Auswertefolge	Auswertefolgen	编程	表达式求值顺序		die
 Argumentanzahl	Argumentanzahlen	编程	函数实参个数		die
@@ -11381,7 +11381,7 @@ Arraygröße	Arraygrößen	编程	数组元素容量大小		die
 Datengröße	Datengrößen	编程	数据占用字节规模		die
 Dateigröße	Dateigrößen	编程	文件字节大小		die
 Gesamtgröße	Gesamtgrößen	编程	总字节大小；总尺寸，总规模		die
-Gesamtausdruck	Gesamtausdrücke	编程	完整复合表达式	Gesamtausdruckes|Gesamtausdrucks	der
+Gesamtausdruck	Gesamtausdrücke	编程	完整复合表达式	Gesamtausdruckes|Gesamtausdrucks|Gesamt-Ausdruck|Gesamt-Ausdrucks|Gesamt-Ausdruckes|Gesamt-Ausdrücke|Gesamt-Ausdrücken	der
 Statuscode	Statuscodes	编程	状态返回码		der
 Typfehler	Typfehler	编程	类型不匹配错误	Typfehlers	der
 Eingabefehler	Eingabefehler	编程	非法输入格式错误	Eingabefehlers	der
@@ -11393,7 +11393,7 @@ Mixed-Signal	-	微电子	数模混合信号（电路）	Mixed-Signals	das
 Batteriekapazität	Batteriekapazitäten	电能技术	电池容量		die
 Untermenge	Untermengen	数学	子集（同 Teilmenge）		die
 Kreuzmenge	Kreuzmengen	数学	笛卡尔乘积集 A × B		die
-Symbolmenge	Symbolmengen	计算机技术	符号集合，字母表		die
+Symbolmenge	Symbolmengen	计算机技术	符号集合，用作编码或构造字符串时也称为字母表	Symbol-Menge|Symbol-Mengen	die
 Anfangsmenge	Anfangsmengen	数学	起始集合		die
 Abbildungsregel	Abbildungsregeln	数学	映射对应法则 f: x ↦ f(x)		die
 Vektorfunktion	Vektorfunktionen	分析	向量值函数 f: ℝⁿ → ℝᵐ		die
@@ -11996,7 +11996,7 @@ Semesterwochenstunde	Semesterwochenstunden	课程基础词汇	学期周学时（
 Metadaten	-	编程	元数据（描述数据属性的管理信息）		
 Userspace	-	编程	用户空间（普通应用程序运行的内存区域）	Userspaces|User-Space|User-Spaces	der
 Szenario	Szenarien	学术德语	场景，设想情形	Szenarios	das
-Motordrehzahl	Motordrehzahlen	电能技术	电机转速		die
+Motordrehzahl	Motordrehzahlen	电能技术	电机转速	Motor-Drehzahl|Motor-Drehzahlen	die
 Vorlesungsmitschrift	Vorlesungsmitschriften	课程基础词汇	听课笔记		die
 Deckblatt	Deckblätter	课程基础词汇	封面页	Deckblattes|Deckblatts	das
 Extrablatt	Extrablätter	课程基础词汇	附加答题纸；号外，增刊	Extrablattes|Extrablatts	das
@@ -16351,7 +16351,7 @@ Defektdichte	Defektdichten	微电子	缺陷密度（单位面积上的缺陷数�
 Partikel	Partikel	微电子	颗粒，粒子；（die Partikel，复数 Partikeln，语法）小品词	Partikels|Partikeln	das
 Kontamination	Kontaminationen	微电子	沾污，污染		die
 Waferbonden	-	微电子	晶圆键合（把两片晶圆永久结合在一起）	Waferbondens	das
-Chipgehäuse	Chipgehäuse	微电子	芯片封装外壳	Chipgehäuses|Chipgehäusen	das
+Chipgehäuse	Chipgehäuse	微电子	芯片封装外壳	Chipgehäuses|Chipgehäusen|Chip-Gehäuse|Chip-Gehäuses|Chip-Gehäusen	das
 Gehäusetechnik	Gehäusetechniken	微电子	封装技术		die
 Vereinzelung	Vereinzelungen	微电子	划片，切割成单个芯片		die
 Verbindungstechnik	Verbindungstechniken	微电子	互连技术		die
@@ -17996,7 +17996,7 @@ Emissionswert	Emissionswerte	电能技术	排放值	Emissionswertes|Emissionswer
 Idealwert	Idealwerte	测量技术	理想值	Idealwertes|Idealwerts|Idealwerten	der
 Materialwert	Materialwerte	材料科学	材料参数值；材料价值	Materialwertes|Materialwerts|Materialwerten	der
 Nachrichtenwert	Nachrichtenwerte	学术德语	新闻价值	Nachrichtenwertes|Nachrichtenwerts|Nachrichtenwerten	der
-Ziffernwert	Ziffernwerte	数字技术	数位值	Ziffernwertes|Ziffernwerts|Ziffernwerten	der
+Ziffernwert	Ziffernwerte	数字技术	数位值	Ziffernwertes|Ziffernwerts|Ziffernwerten|Ziffern-Wert|Ziffern-Werte|Ziffern-Werten|Ziffern-Werts|Ziffern-Wertes	der
 Arbeitsgerät	Arbeitsgeräte	课程与技术	工作器具	Arbeitsgeräts|Arbeitsgerätes|Arbeitsgeräten	das
 Aufnahmegerät	Aufnahmegeräte	测量技术	录制设备	Aufnahmegeräts|Aufnahmegerätes|Aufnahmegeräten	das
 Bandgerät	Bandgeräte	计算机技术	磁带机	Bandgeräts|Bandgerätes|Bandgeräten	das
@@ -19072,7 +19072,7 @@ Stromfaden	Stromfäden	物理	流束，流丝	Stromfadens	der
 Kachelnummer	Kachelnummern	计算机技术	页框号		die
 Threadsicherheit	Threadsicherheiten	编程	线程安全		die
 Prioritätswarteschlange	Prioritätswarteschlangen	编程	优先队列		die
-Teilzeichenkette	Teilzeichenketten	编程	子串		die
+Teilzeichenkette	Teilzeichenketten	编程	子串	Teil-Zeichenkette|Teil-Zeichenketten	die
 Zeichenkettenende	Zeichenkettenenden	编程	字符串结尾	Zeichenkettenendes	das
 Eingangsprüfung	Eingangsprüfungen	测量技术	进货检验		die
 Stichprobenprüfung	Stichprobenprüfungen	概率论	抽样检验		die
@@ -22225,7 +22225,7 @@ Konstruktoraufruf	Konstruktoraufrufe	编程	构造函数调用	Konstruktoraufruf
 Standardkonstruktor	Standardkonstruktoren	编程	默认构造函数	Standardkonstruktors	der
 Kopierkonstruktor	Kopierkonstruktoren	编程	拷贝构造函数	Kopierkonstruktors	der
 Zugriffsmethode	Zugriffsmethoden	计算机技术	访问方法		die
-Schnittstellendefinition	Schnittstellendefinitionen	编程	接口定义		die
+Schnittstellendefinition	Schnittstellendefinitionen	编程	接口定义	Schnittstellen-Definition|Schnittstellen-Definitionen	die
 Schablonenklasse	Schablonenklassen	编程	模板类		die
 Funktionsschablone	Funktionsschablonen	编程	函数模板		die
 Containerklasse	Containerklassen	编程	容器类		die
@@ -22475,7 +22475,7 @@ Gültigkeitsbit	Gültigkeitsbits	计算机技术	有效位		das
 Änderungsbit	Änderungsbits	计算机技术	修改位（脏位）		das
 Schreibpuffer	Schreibpuffer	计算机技术	写缓冲	Schreibpuffers|Schreibpuffern	der
 Lesepuffer	Lesepuffer	计算机技术	读缓冲	Lesepuffers|Lesepuffern	der
-Eingabepuffer	Eingabepuffer	计算机技术	输入缓冲区	Eingabepuffers|Eingabepuffern	der
+Eingabepuffer	Eingabepuffer	计算机技术	输入缓冲区	Eingabepuffers|Eingabepuffern|Eingabe-Puffer|Eingabe-Puffers|Eingabe-Puffern	der
 Ausgabepuffer	Ausgabepuffer	计算机技术	输出缓冲区	Ausgabepuffers|Ausgabepuffern	der
 Adressvergleicher	Adressvergleicher	计算机技术	地址比较器	Adressvergleichers|Adressvergleichern	der
 Adressfeld	Adressfelder	计算机技术	地址字段；（信封、表格的）地址栏	Adressfeldes|Adressfelds|Adressfeldern	das
@@ -22500,7 +22500,7 @@ Schnittstellenbaustein	Schnittstellenbausteine	计算机技术	接口芯片	Schn
 Richtungsregister	Richtungsregister	计算机技术	方向寄存器	Richtungsregisters|Richtungsregistern	das
 Portleitung	Portleitungen	计算机技术	端口线		die
 Eingangspin	Eingangspins	计算机技术	输入引脚		der
-Ausgangspin	Ausgangspins	计算机技术	输出引脚		der
+Ausgangspin	Ausgangspins	计算机技术	输出引脚	Ausgangs-Pin|Ausgangs-Pins	der
 Registerbeschreibung	Registerbeschreibungen	计算机技术	寄存器说明		die
 Datenblattangabe	Datenblattangaben	计算机技术	数据手册参数		die
 Firmwareaktualisierung	Firmwareaktualisierungen	计算机技术	固件更新		die
@@ -22740,7 +22740,7 @@ Entwicklerwerkzeug	Entwicklerwerkzeuge	编程	开发者工具	Entwicklerwerkzeug
 Programmierstil	Programmierstile	编程	编程风格	Programmierstils|Programmierstiles|Programmierstilen	der
 Programmierrichtlinie	Programmierrichtlinien	编程	编码规范		die
 Programmierparadigma	Programmierparadigmen	编程	编程范式	Programmierparadigmata|Programmierparadigmas	das
-Programmierkonzept	Programmierkonzepte	编程	编程概念	Programmierkonzepts|Programmierkonzeptes|Programmierkonzepten	das
+Programmierkonzept	Programmierkonzepte	编程	编程概念	Programmierkonzepts|Programmierkonzeptes|Programmierkonzepten|Programmier-Konzept|Programmier-Konzepte|Programmier-Konzepts|Programmier-Konzeptes|Programmier-Konzepten	das
 Programmierkenntnis	Programmierkenntnisse	编程	编程知识	Programmierkenntnissen	die
 Programmgerüst	Programmgerüste	编程	程序框架	Programmgerüstes|Programmgerüsts|Programmgerüsten	das
 Codegerüst	Codegerüste	编程	代码框架	Codegerüstes|Codegerüsts|Codegerüsten	das
@@ -22846,7 +22846,7 @@ Gleitkommavariable	Gleitkommavariablen	编程	浮点变量		die
 Referenztyp	Referenztypen	编程	引用类型	Referenztyps	der
 Wertetyp	Wertetypen	编程	值类型	Wertetyps	der
 Zahlenüberlauf	Zahlenüberläufe	编程	数值溢出	Zahlenüberlaufs|Zahlenüberlaufes|Zahlenüberläufen	der
-Zugriffsoperator	Zugriffsoperatoren	编程	成员访问运算符	Zugriffsoperators	der
+Zugriffsoperator	Zugriffsoperatoren	编程	成员访问运算符	Zugriffsoperators|Zugriffs-Operator|Zugriffs-Operatoren|Zugriffs-Operators	der
 Feldlänge	Feldlängen	编程	数组长度		die
 Listenanfang	Listenanfänge	编程	表头	Listenanfanges|Listenanfangs|Listenanfängen	der
 Listenende	Listenenden	编程	表尾	Listenendes	das
@@ -22967,7 +22967,7 @@ Ressourcenfreigabe	Ressourcenfreigaben	编程	资源释放		die
 Destruktoraufruf	Destruktoraufrufe	编程	析构函数调用	Destruktoraufrufs|Destruktoraufrufes|Destruktoraufrufen	der
 Basisklassenkonstruktor	Basisklassenkonstruktoren	编程	基类构造函数	Basisklassenkonstruktors	der
 Instanzmethode	Instanzmethoden	编程	实例方法		die
-Hilfsfunktion	Hilfsfunktionen	编程	辅助函数		die
+Hilfsfunktion	Hilfsfunktionen	编程	辅助函数	Hilfs-Funktion|Hilfs-Funktionen	die
 Hilfsklasse	Hilfsklassen	编程	辅助类		die
 Programmbaustein	Programmbausteine	编程	程序构件	Programmbausteins|Programmbausteines|Programmbausteinen	der
 Programmkopf	Programmköpfe	编程	程序首部	Programmkopfs|Programmkopfes|Programmköpfen	der
@@ -22982,7 +22982,7 @@ Implementierungsteil	Implementierungsteile	编程	实现部分	Implementierungst
 Funktionsbeschreibung	Funktionsbeschreibungen	课程与技术	功能说明		die
 Funktionsumfang	Funktionsumfänge	编程	功能范围	Funktionsumfanges|Funktionsumfangs|Funktionsumfängen	der
 Aufrufhierarchie	Aufrufhierarchien	编程	调用层次		die
-Aufrufparameter	Aufrufparameter	编程	调用参数	Aufrufparameters|Aufrufparametern	der
+Aufrufparameter	Aufrufparameter	编程	调用参数	Aufrufparameters|Aufrufparametern|Aufruf-Parameter|Aufruf-Parameters|Aufruf-Parametern	der
 Aufrufreihenfolge	Aufrufreihenfolgen	编程	调用顺序		die
 Nachrichtenlänge	Nachrichtenlängen	通信	消息长度		die
 Nachrichtenformat	Nachrichtenformate	通信	消息格式	Nachrichtenformates|Nachrichtenformats|Nachrichtenformaten	das
@@ -31537,7 +31537,7 @@ Strategiemuster	Strategiemuster	编程	策略模式	Strategiemusters|Strategiemu
 Ausnahmesicherheit	Ausnahmesicherheiten	编程	异常安全性		die
 Geschwisterknoten	Geschwisterknoten	编程	兄弟节点	Geschwisterknotens	der
 Streutabelle	Streutabellen	编程	散列表，哈希表		die
-Füllbyte	Füllbytes	计算机技术	填充字节		das
+Füllbyte	Füllbytes	计算机技术	填充字节	Füll-Byte|Füll-Bytes|Padding-Byte|Padding-Bytes	das
 Makroexpansion	Makroexpansionen	编程	宏展开		die
 Zwischendarstellung	Zwischendarstellungen	编程	中间表示		die
 Schleifenausrollen	-	编程	循环展开	Schleifenausrollens	das
@@ -56805,7 +56805,7 @@ Stereobasis	Stereobasen	信号处理	立体声基线		die
 Stereofonie	Stereofonien	信号处理	立体声技术		die
 Stereorektifizierung	Stereorektifizierungen	信号处理	立体校正（使对应点位于同一扫描行）		die
 Stimmhaftigkeit	Stimmhaftigkeiten	信号处理	清浊音特征，有声度		die
-Strukturelement	Strukturelemente	信号处理	结构元素，形态学内核	Strukturelements|Strukturelementes|Strukturelementen	das
+Strukturelement	Strukturelemente	信号处理	结构元素，形态学内核；编程中指结构体成员	Strukturelements|Strukturelementes|Strukturelementen|Struktur-Element|Struktur-Elemente|Struktur-Elementen|Struktur-Elements|Struktur-Elementes	das
 Strukturtensor	Strukturtensoren	信号处理	结构张量	Strukturtensors	der
 Studiomonitor	Studiomonitore	信号处理	监听音箱	Studiomonitoren|Studiomonitors	der
 Subbandfilter	Subbandfilter	信号处理	子带滤波器	Subbandfilters|Subbandfiltern	das|der
@@ -57126,7 +57126,7 @@ Haupttaktsignal	Haupttaktsignale	数字技术	主时钟信号	Haupttaktsignals|H
 LIN-Bus	LIN-Busse	通信	LIN 车载单线串行总线	LIN-Busses|LIN-Bussen	der
 Lockstep-Betrieb	Lockstep-Betriebe	自动化	锁步双核运行，实时比对防硬件故障	Lockstep-Betriebes|Lockstep-Betriebs|Lockstep-Betrieben	der
 Peripheriebaustein	Peripheriebausteine	数字技术	外设芯片，外设模块	Peripheriebausteins|Peripheriebausteines|Peripheriebausteinen	der
-Peripherieregister	Peripherieregister	数字技术	外设寄存器	Peripherieregisters|Peripherieregistern	das
+Peripherieregister	Peripherieregister	数字技术	外设寄存器	Peripherieregisters|Peripherieregistern|Peripherie-Register|Peripherie-Registern|Peripherie-Registers	das
 Peripherieschnittstelle	Peripherieschnittstellen	数字技术	外设接口		die
 Pin-Multiplexing	-	数字技术	引脚复用，多外设共享物理引脚	Pin-Multiplexings	das
 Präemption	Präemptionen	计算机技术	抢占，高优先级任务中断低优先级任务		die
@@ -83341,6 +83341,35 @@ L'Hospitalsche Regel	L'Hospitalsche Regeln	分析	洛必达法则：0/0 或 ∞/
 beschränkte Funktion	beschränkte Funktionen	分析	有界函数	beschränkten Funktion|beschränkter Funktion|beschränkten Funktionen|beschränkter Funktionen	die
 konstante Funktion	konstante Funktionen	分析	常值函数	konstanten Funktion|konstanter Funktion|konstanten Funktionen|konstanter Funktionen	die
 Dirichlet-Funktion	Dirichlet-Funktionen	分析	狄利克雷函数，有理点取 1、无理点取 0，黎曼不可积		die
+Strukturdefinition	Strukturdefinitionen	编程	结构体定义，规定结构体的成员及其类型		die
+Padding	-	编程	为满足内存对齐要求而在成员之间或结构体末尾留出的填充空间	Paddings	das
+Spezifizierer	Spezifizierer	编程	说明符，用于指定类型或格式等属性	Spezifizierers	der
+Bitdarstellung	Bitdarstellungen	计算机技术	位表示，用一串二进制位表示数据	Bit-Darstellung|Bit-Darstellungen	die
+Kleinste-Quadrate-Lösung	Kleinste-Quadrate-Lösungen	线性代数	最小二乘解，使残差平方和最小的解		die
+Ausgleichsparabel	Ausgleichsparabeln	线性代数	拟合抛物线，用二次函数近似一组数据点所得的曲线		die
+Einleseprozess	Einleseprozesse	编程	数据读入过程	Einleseprozesses	der
+Computersystemmodell	Computersystemmodelle	计算机技术	计算机系统模型，用于描述系统各组成部分及其相互作用	Computersystemmodells|Computersystem-Modell|Computersystem-Modelle|Computersystem-Modells	das
+Zeichenliteral-Konvertierung	Zeichenliteral-Konvertierungen	编程	字符字面量转换	Zeichenliteralkonvertierung|Zeichenliteralkonvertierungen	die
+Stringliteral-Verkettung	Stringliteral-Verkettungen	编程	字符串字面量拼接，编译时将相邻的字符串字面量合为一个	Stringliteralverkettung|Stringliteralverkettungen	die
+Positionsermittlung	Positionsermittlungen	测量技术	位置测定；编程中指确定当前读写位置		die
+Breitenparameter	Breitenparameter	编程	宽度参数，用于指定输入或输出的字段宽度	Breitenparameters|Breiten-Parameter|Breiten-Parameters|Breiten-Parametern	der
+Integer-Binärdarstellung	Integer-Binärdarstellungen	编程	整数的二进制表示	Integerbinärdarstellung|Integerbinärdarstellungen	die
+Gleitkomma-Binärdarstellung	Gleitkomma-Binärdarstellungen	编程	浮点数的二进制表示	Gleitkommabinärdarstellung|Gleitkommabinärdarstellungen	die
+Stringende	Stringenden	编程	字符串末尾，在C语言中以空字符标记	Stringendes|String-Ende|String-Enden|String-Endes	das
+Feldbreite	Feldbreiten	编程	字段宽度，格式化输出时指定最少占用的字符数，格式化输入时可限制最多读取的字符数		die
+Dezimaltrennzeichen	Dezimaltrennzeichen	编程	小数分隔符，用于分隔整数部分和小数部分的点或逗号	Dezimaltrennzeichens	das
+Strukturvariable	Strukturvariablen	编程	结构体类型的变量		die
+Strukturbezeichner	Strukturbezeichner	编程	结构体标识符	Strukturbezeichners|Strukturbezeichnern	der
+Zeichenstrom	Zeichenströme	编程	字符流，按顺序读写的字符序列	Zeichenstroms|Zeichenstromes	der
+Halbleiterelement	Halbleiterelemente	微电子	元素半导体，如硅或锗；半导体元件	Halbleiterelements|Halbleiterelementes	das
+Matrix-Vektor-Form	Matrix-Vektor-Formen	线性代数	矩阵向量形式，用矩阵和向量表示方程或运算的写法		die
+Vorzeichenart	Vorzeichenarten	编程	整数类型的符号属性，区分有符号和无符号		die
+Initialisiererliste	Initialisiererlisten	编程	初始化列表，按规则为各元素或成员提供初值	Initialisierer-Liste|Initialisierer-Listen	die
+Nullinitialisierung	Nullinitialisierungen	编程	零初始化，将对象初始化为相应类型的零值	Null-Initialisierung|Null-Initialisierungen	die
+Strukturarray	Strukturarrays	编程	结构体数组，元素均为同一结构体类型的数组	Struktur-Array|Struktur-Arrays	das
+Prozessordatenblatt	Prozessordatenblätter	计算机技术	处理器数据手册，列出处理器的技术参数和工作条件	Prozessordatenblatts|Prozessordatenblattes|Prozessor-Datenblatt|Prozessor-Datenblatts|Prozessor-Datenblattes|Prozessor-Datenblätter|Prozessor-Datenblättern	das
+Prozessordatenpfad	Prozessordatenpfade	计算机技术	处理器数据通路，负责传送和处理数据的硬件部分	Prozessordatenpfads|Prozessordatenpfades|Prozessor-Datenpfad|Prozessor-Datenpfade|Prozessor-Datenpfaden|Prozessor-Datenpfads|Prozessor-Datenpfades	der
+Adressraumverwaltung	Adressraumverwaltungen	计算机技术	地址空间管理，负责分配和维护进程可用的地址范围	Adressraum-Verwaltung|Adressraum-Verwaltungen	die
 Aufriss	Aufrisse	工程力学	正视图，立面图；概要，概述	Aufrisses|Aufrissen	der
 Aufschluss	Aufschlüsse	学术德语	说明，信息（über）；（化学）分解处理；（地质）露头	Aufschlusses|Aufschlüssen	der
 Ausbildung	Ausbildungen	课程基础词汇	（职业）培训，教育；形成，发展		die
