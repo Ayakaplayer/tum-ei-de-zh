@@ -44472,7 +44472,7 @@ Abort	Aborte	医学技术	流产；厕所（旧）	Aborts|Abortes|Aborten	der
 Labor	Labore	课程与技术	实验室	Labors|Laboren	das
 Laborant	Laboranten	课程与技术	实验室技术员		der
 Laboratorium	Laboratorien	课程与技术	实验室	Laboratoriums	das
-Labrador	Labradore	课程基础词汇	拉布拉多犬；拉布拉多（地区）	Labradors	der
+Labrador	Labradore	课程基础词汇	拉布拉多犬；（das，地名，无复数）拉布拉多地区	Labradors	der
 Labsal	Labsale	课程基础词汇	提神之物，慰藉	Labsals|Labsalen	das
 Labyrinth	Labyrinthe	课程基础词汇	迷宫；内耳迷路	Labyrinths|Labyrinthes|Labyrinthen	das
 Lachen	-	课程基础词汇	笑，笑声	Lachens	das
@@ -68681,7 +68681,7 @@ Sendeplatz	Sendeplätze	课程与技术	节目时段	Sendeplatzes|Sendeplätzen	
 Truppenübungsplatz	Truppenübungsplätze	课程与技术	军事训练场	Truppenübungsplatzes|Truppenübungsplätzen	der
 Tummelplatz	Tummelplätze	课程与技术	游戏场；聚集地	Tummelplatzes|Tummelplätzen	der
 Weideplatz	Weideplätze	课程与技术	牧场	Weideplatzes|Weideplätzen	der
-Kaffeeplausch	Kaffeeplausche	课程与技术	喝咖啡闲聊	Kaffeeplauschs|Kaffeeplausches	der
+Kaffeeplausch	Kaffeeplausche	课程与技术	喝咖啡闲聊	Kaffeeplauschs|Kaffeeplausches|Kaffeepläusche|Kaffeepläuschen	der
 Firmenpleite	Firmenpleiten	课程与技术	公司倒闭		die
 Staatspleite	Staatspleiten	课程与技术	国家破产		die
 Schlussplädoyer	Schlussplädoyers	课程与技术	结案陈词		das
@@ -75312,7 +75312,7 @@ Modellbahner	Modellbahner	课程基础词汇	火车模型爱好者	Modellbahners
 Modernist	Modernisten	课程基础词汇	现代主义者		der
 Mofette	Mofetten	课程基础词汇	二氧化碳喷气孔		die
 Mogelei	Mogeleien	课程基础词汇	作弊		die
-Mogul	Moguln	课程基础词汇	大亨	Moguls	der
+Mogul	Moguln	课程基础词汇	大亨	Moguls|Mogule|Mogulen	der
 Mohr	Mohren	课程基础词汇	摩尔人（旧称）		der
 Molar	Molare	医学技术	臼齿	Molaren|Molars	der
 Molekularbiologie	-	医学技术	分子生物学		die
@@ -83337,7 +83337,7 @@ Stromschnelle	Stromschnellen	课程基础词汇	急流，湍滩		die
 Tiefschlag	Tiefschläge	课程基础词汇	（拳击）低击犯规；沉重打击	Tiefschlags|Tiefschlages|Tiefschlägen	der
 Trittstufe	Trittstufen	课程与技术	（楼梯）踏步，踏板		die
 Schnellschluss	Schnellschlüsse	电能技术	（汽轮机）紧急停机，快速关断	Schnellschlusses|Schnellschlüssen	der
-L'Hospitalsche Regel	L'Hospitalsche Regeln	分析	洛必达法则：0/0 或 ∞/∞ 型极限可改求导数之比的极限，前提是后者存在	L'Hospitalschen Regel|L'Hospitalscher Regel|L'Hospitalschen Regeln|L'Hospitalscher Regeln	die
+L'Hospitalsche Regel	L'Hospitalsche Regeln	分析	洛必达法则：0/0 或 ∞/∞ 型极限可改求导数之比的极限。前提是在极限点附近（该点本身除外）两函数可导、分母的导数不为零，且导数之比有极限（含 ±∞）	L'Hospitalschen Regel|L'Hospitalscher Regel|L'Hospitalschen Regeln|L'Hospitalscher Regeln	die
 beschränkte Funktion	beschränkte Funktionen	分析	有界函数	beschränkten Funktion|beschränkter Funktion|beschränkten Funktionen|beschränkter Funktionen	die
 konstante Funktion	konstante Funktionen	分析	常值函数	konstanten Funktion|konstanter Funktion|konstanten Funktionen|konstanter Funktionen	die
 Dirichlet-Funktion	Dirichlet-Funktionen	分析	狄利克雷函数，有理点取 1、无理点取 0，黎曼不可积		die
