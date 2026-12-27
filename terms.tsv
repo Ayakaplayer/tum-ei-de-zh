@@ -10376,8 +10376,8 @@ stetig differenzierbar	-	分析	连续可微的（C¹ 类函数）	stetig differ
 Umkehrregel	Umkehrregeln	数学	反函数求导法则：(f⁻¹)'(y) = 1 / f'(f⁻¹(y))		die
 logarithmische Ableitung	logarithmische Ableitungen	分析	对数导数 f'(x)/f(x)；取对数求导法	logarithmische Ableitungen|logarithmischen Ableitung|logarithmischen Ableitungen|logarithmischer Ableitung|logarithmischer Ableitungen	die
 höhere Ableitung	höhere Ableitungen	分析	高阶导数 f⁽ⁿ⁾(x)	höhere Ableitungen|höheren Ableitung|höheren Ableitungen|höherer Ableitung|höherer Ableitungen	die
-Regel von L-Hospital	-	分析	洛必达法则	Hospitalsche Regel|Regel von de L-Hospital	
-Satz von L-Hospital	-	分析	洛必达定理（未定式极限求法准则）	Satzes von L-Hospital	
+Regel von L-Hospital	-	分析	洛必达法则	Hospitalsche Regel|Regel von de L-Hospital|Regel von L'Hospital|Regel von de L'Hospital|Regel von de l'Hospital|L'Hospital	
+Satz von L-Hospital	-	分析	洛必达定理（未定式极限求法准则）	Satzes von L-Hospital|Satz von L'Hospital	
 Maclaurin-Reihe	Maclaurin-Reihen	分析	麦克劳林级数		die
 Lagrange-Restglied	Lagrange-Restglieder	线性代数	拉格朗日型余项 f⁽ⁿ⁺¹⁾(ξ)/(n + 1)! · (x − x₀)ⁿ⁺¹	Lagrange-Restgliedes|Lagrange-Restglieds	das
 Extremalstelle	Extremalstellen	分析	极值点（极值所在的自变量点）		die
@@ -15540,7 +15540,7 @@ Beantwortung	Beantwortungen	学术德语	回答，解答		die
 Bemessung	Bemessungen	电能技术	尺寸设计，额定值的确定		die
 Abstimmung	Abstimmungen	高频技术	调谐；协调；投票表决		die
 Umstellung	Umstellungen	数学	移项，变形；转换；适应，调整		die
-Verfeinerung	Verfeinerungen	数值数学	细化，改进		die
+Verfeinerung	Verfeinerungen	数值数学	细化，改进；（区间划分的）加细		die
 Vergröberung	Vergröberungen	数值数学	粗化		die
 Verschlechterung	Verschlechterungen	学术德语	变差，恶化		die
 Einschätzung	Einschätzungen	学术德语	估计，评价		die
@@ -42502,7 +42502,7 @@ Feigheit	-	课程基础词汇	怯懦		die
 Feigling	Feiglinge	课程基础词汇	胆小鬼	Feiglings|Feiglingen	der
 Feind	Feinde	课程基础词汇	敌人	Feinds|Feindes|Feinden	der
 Feindlichkeit	Feindlichkeiten	课程基础词汇	敌意		die
-Feinheit	Feinheiten	课程基础词汇	细微之处		die
+Feinheit	Feinheiten	课程基础词汇	细微之处；（区间划分的）细度，最长子区间的长度		die
 Felchen	Felchen	课程基础词汇	白鲑	Felchens	der
 Feldweg	Feldwege	课程基础词汇	田间小路	Feldwegs|Feldweges|Feldwegen	der
 Feldwebel	Feldwebel	课程基础词汇	中士	Feldwebels|Feldwebeln	der
@@ -83337,3 +83337,7 @@ Stromschnelle	Stromschnellen	课程基础词汇	急流，湍滩		die
 Tiefschlag	Tiefschläge	课程基础词汇	（拳击）低击犯规；沉重打击	Tiefschlags|Tiefschlages|Tiefschlägen	der
 Trittstufe	Trittstufen	课程与技术	（楼梯）踏步，踏板		die
 Schnellschluss	Schnellschlüsse	电能技术	（汽轮机）紧急停机，快速关断	Schnellschlusses|Schnellschlüssen	der
+L'Hospitalsche Regel	L'Hospitalsche Regeln	分析	洛必达法则：0/0 或 ∞/∞ 型极限可改求导数之比的极限，前提是后者存在	L'Hospitalschen Regel|L'Hospitalscher Regel|L'Hospitalschen Regeln|L'Hospitalscher Regeln	die
+beschränkte Funktion	beschränkte Funktionen	分析	有界函数	beschränkten Funktion|beschränkter Funktion|beschränkten Funktionen|beschränkter Funktionen	die
+konstante Funktion	konstante Funktionen	分析	常值函数	konstanten Funktion|konstanter Funktion|konstanten Funktionen|konstanter Funktionen	die
+Dirichlet-Funktion	Dirichlet-Funktionen	分析	狄利克雷函数，有理点取 1、无理点取 0，黎曼不可积		die
