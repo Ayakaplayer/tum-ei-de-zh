@@ -2148,8 +2148,8 @@ partiell	-	数学	偏的（导数、微分）；部分的	partielle|partiellen|p
 infinitesimal	-	数学	无穷小的	infinitesimale|infinitesimalen|infinitesimaler|infinitesimales|infinitesimalem	
 teilbar	-	数学	（数学）可整除的；可分割的，可分的	teilbare|teilbaren|teilbarer|teilbares|teilbarem	
 teilerfremd	-	数学	互素的（最大公约数为 1）	teilerfremde|teilerfremden|teilerfremder|teilerfremdes|teilerfremdem	
-gerade	-	数学	偶数的；直的；恰好，刚刚（副词）；正在（副词）		
-ungerade	-	数学	奇数的；不直的		
+gerade	-	数学	偶数的；直的；恰好，刚刚（副词）；正在（副词）	geraden|gerader|gerades|geradem	
+ungerade	-	数学	奇数的；不直的	ungeraden|ungerader|ungerades|ungeradem	
 affin	-	数学	仿射的（线性变换加平移）	affine|affinen|affiner|affines|affinem	
 komplexe Zahl	komplexe Zahlen	数学	复数	komplexen Zahl|komplexer Zahl|komplexe Zahlen|komplexen Zahlen|komplexer Zahlen	die
 reelle Zahl	reelle Zahlen	数学	实数	reellen Zahl|reeller Zahl|reelle Zahlen|reellen Zahlen|reeller Zahlen	die
@@ -2973,7 +2973,7 @@ höchstens	-	学术德语	至多，不超过
 mindestens	-	学术德语	至少，不少于		
 wenigstens	-	学术德语	至少		
 näherungsweise	-	学术德语	近似地		
-annähernd	-	学术德语	近似地，将近		
+annähernd	-	学术德语	近似地，将近	annähernde|annähernden|annähernder|annäherndes|annäherndem	
 voneinander	-	学术德语	彼此，互相（之间）		
 zueinander	-	学术德语	彼此，相互（对对方）		
 aufeinander	-	学术德语	彼此叠合，相互作用；相继		
@@ -2991,7 +2991,7 @@ aufgrund	-	学术德语	由于，根据
 infolge	-	学术德语	由于，因为		
 zufolge	-	学术德语	根据，按照		
 gemäß	-	学术德语	按照，根据		
-laut	-	学术德语	根据，按照；大声的		
+laut	-	学术德语	根据，按照；大声的	laute|lauten|lauter|lautes|lautem	
 außer	-	学术德语	除……之外		
 außerhalb	-	学术德语	在……之外		
 innerhalb	-	学术德语	在……之内		
@@ -3015,7 +3015,7 @@ woraus	-	学术德语	由此，从中（得出）；由什么（制成、得出�
 stets	-	学术德语	总是，始终		
 genau dann	-	学术德语	当且仅当，常与 wenn 连用		
 lediglich	-	学术德语	仅仅，只		
-ausschließlich	-	学术德语	仅，只；排他的		
+ausschließlich	-	学术德语	仅，只；排他的	ausschließliche|ausschließlichen|ausschließlicher|ausschließliches|ausschließlichem	
 nämlich	-	学术德语	即，也就是；因为		
 sozusagen	-	学术德语	可以说		
 schließlich	-	学术德语	最后，最终；毕竟		
@@ -3043,7 +3043,7 @@ idealerweise	-	学术德语	理想情况下
 möglicherweise	-	学术德语	可能，也许		
 möglichst	-	学术德语	尽可能		
 sinngemäß	-	学术德语	按其意义，类推适用		
-dementsprechend	-	学术德语	相应地，据此		
+dementsprechend	-	学术德语	相应地，据此	dementsprechende|dementsprechenden|dementsprechender|dementsprechendes|dementsprechendem	
 folgendermaßen	-	学术德语	如下，按以下方式		
 ansonsten	-	学术德语	否则；除此之外		
 andernfalls	-	学术德语	否则		
@@ -5674,7 +5674,7 @@ genaugenommen	-	学术德语	严格地说	genau genommen
 interessanterweise	-	学术德语	有趣的是		
 zweckmäßigerweise	-	学术德语	为方便起见，宜		
 günstigerweise	-	学术德语	有利的做法是，方便起见		
-zwangsläufig	-	学术德语	必然地		
+zwangsläufig	-	学术德语	必然地	zwangsläufige|zwangsläufigen|zwangsläufiger|zwangsläufiges|zwangsläufigem	
 fälschlicherweise	-	学术德语	错误地		
 unter Zuhilfenahme	-	学术德语	借助，利用		
 Achtung	-	学术德语	注意；尊敬，敬重		die
@@ -11605,12 +11605,12 @@ automatisch	-	计算机技术	自动的	automatische|automatischem|automatischen
 hybrid	-	电路理论	混合的	hybride|hybridem|hybriden|hybrider|hybrides	
 notwendigerweise	-	数学	必然地，作为必要条件必定		
 vergleichsweise	-	学术德语	相对而言，与……相比		
-verhältnismäßig	-	学术德语	按比例地，相对较为……地		
-ausnahmslos	-	学术德语	毫无例外地，对一切情形普遍成立地		
+verhältnismäßig	-	学术德语	按比例地，相对较为……地	verhältnismäßige|verhältnismäßigen|verhältnismäßiger|verhältnismäßiges|verhältnismäßigem	
+ausnahmslos	-	学术德语	毫无例外地，对一切情形普遍成立地	ausnahmslose|ausnahmslosen|ausnahmsloser|ausnahmsloses|ausnahmslosem	
 ausnahmsweise	-	学术德语	例外地，在特殊退化情形下		
 sinnvollerweise	-	学术德语	合理明智地		
 vernünftigerweise	-	学术德语	合理地		
-erwartungsgemäß	-	学术德语	不出所料地，与理论预期完全一致地		
+erwartungsgemäß	-	学术德语	不出所料地，与理论预期完全一致地	erwartungsgemäße|erwartungsgemäßen|erwartungsgemäßer|erwartungsgemäßes|erwartungsgemäßem	
 erfahrungsgemäß	-	学术德语	根据工程经验		
 zufälligerweise	-	概率论	随机偶然地，巧合地		
 fehlerhafterweise	-	学术德语	错误地		
@@ -11623,8 +11623,8 @@ ziffernweise	-	数字技术	逐位数字地
 gliederweise	-	分析	逐项地		
 gruppenweise	-	数字技术	按组成批地		
 stichprobenweise	-	概率论	抽样检验地		
-zahlenmäßig	-	数学	在数值大小上地		
-schlagartig	-	电路理论	突发性地，阶跃瞬间地		
+zahlenmäßig	-	数学	在数值大小上地	zahlenmäßige|zahlenmäßigen|zahlenmäßiger|zahlenmäßiges|zahlenmäßigem	
+schlagartig	-	电路理论	突发性地，阶跃瞬间地	schlagartige|schlagartigen|schlagartiger|schlagartiges|schlagartigem	
 anderenfalls	-	学术德语	否则		
 erneut	-	学术德语	再次，重新		
 informieren	-	学术德语	告知；sich informieren：了解，查询	informiere|informierst|informiert|informierest|informieret|informierte|informiertest|informierten|informiertet|informierend|informierende|informierenden|informierender|informierendes|informierendem|informierter|informiertes|informiertem|informier	
@@ -28754,9 +28754,9 @@ insoweit	-	学术德语	在此范围内
 indessen	-	学术德语	然而；与此同时		
 gleichwohl	-	学术德语	尽管如此		
 mitunter	-	学术德语	有时		
-vornehmlich	-	学术德语	主要地		
-naturgemäß	-	学术德语	自然而然地		
-notgedrungen	-	学术德语	迫不得已地		
+vornehmlich	-	学术德语	主要地	vornehmliche|vornehmlichen|vornehmlicher|vornehmliches|vornehmlichem	
+naturgemäß	-	学术德语	自然而然地	naturgemäße|naturgemäßen|naturgemäßer|naturgemäßes|naturgemäßem	
+notgedrungen	-	学术德语	迫不得已地	notgedrungene|notgedrungenen|notgedrungener|notgedrungenes|notgedrungenem	
 schlechterdings	-	学术德语	简直，完全		
 schlichtweg	-	学术德语	干脆，完全		
 zuvörderst	-	学术德语	首先		
@@ -28811,7 +28811,7 @@ geradewegs	-	课程基础词汇	径直
 geradezu	-	学术德语	简直		
 gleichermaßen	-	学术德语	同样地		
 gleichsam	-	学术德语	仿佛		
-hälftig	-	数学	各半地		
+hälftig	-	数学	各半地	hälftige|hälftigen|hälftiger|hälftiges|hälftigem	
 herum	-	课程基础词汇	周围，大约		
 heutzutage	-	课程基础词汇	如今		
 hierzulande	-	学术德语	在本国		
@@ -28845,14 +28845,14 @@ sonntags	-	课程基础词汇	每逢周日
 umgehend	-	课程与技术	立即		
 umsonst	-	课程基础词汇	免费；徒劳		
 unlängst	-	学术德语	不久前		
-vergeblich	-	课程基础词汇	徒劳地		
+vergeblich	-	课程基础词汇	徒劳地	vergebliche|vergeblichen|vergeblicher|vergebliches|vergeblichem	
 vielerorts	-	学术德语	在许多地方		
 vielmehr	-	学术德语	而是		
 vorab	-	学术德语	事先		
 vorweg	-	学术德语	预先		
 weitestgehend	-	学术德语	极大程度上		
 womöglich	-	学术德语	可能		
-zeitweilig	-	学术德语	一时地		
+zeitweilig	-	学术德语	一时地	zeitweilige|zeitweiligen|zeitweiliger|zeitweiliges|zeitweiligem	
 zugleich	-	学术德语	同时		
 zumeist	-	学术德语	多半		
 zusehends	-	学术德语	眼看着		
@@ -38949,7 +38949,7 @@ naschen	-	课程基础词汇	偷嘴吃甜食	nasche|naschst|nascht|naschest|nasc
 schlemmen	-	课程基础词汇	大吃美食	schlemme|schlemmst|schlemmt|schlemmest|schlemmet|schlemmte|schlemmtest|schlemmten|schlemmtet|schlemm|schlemmend|schlemmende|schlemmenden|schlemmender|schlemmendes|schlemmendem|geschlemmt|geschlemmte|geschlemmten|geschlemmter|geschlemmtes|geschlemmtem	
 allemal	-	课程基础词汇	（口语）无论如何，肯定，绰绰有余		
 allerseits	-	课程基础词汇	各位；从各方面		
-anstandslos	-	课程基础词汇	毫无异议地；顺利地，无故障地		
+anstandslos	-	课程基础词汇	毫无异议地；顺利地，无故障地	anstandslose|anstandslosen|anstandsloser|anstandsloses|anstandslosem	
 bestens	-	课程基础词汇	极好地		
 dereinst	-	课程基础词汇	有朝一日		
 einerlei	-	课程基础词汇	无所谓		
@@ -39046,7 +39046,7 @@ Platz greifen	-	课程与技术	蔓延开来
 allenthalben	-	学术德语	到处		
 allseits	-	课程与技术	各方面，人人		
 anderntags	-	课程与技术	第二天		
-ausnehmend	-	课程与技术	格外地		
+ausnehmend	-	课程与技术	格外地	ausnehmende|ausnehmenden|ausnehmender|ausnehmendes|ausnehmendem	
 dergestalt	-	学术德语	以如此方式		
 eingedenk	-	学术德语	考虑到，铭记着		
 gemeinhin	-	学术德语	通常，一般		
@@ -39055,14 +39055,14 @@ kurzerhand	-	课程与技术	干脆，当即
 landauf	-	课程与技术	全国各地		
 nachgerade	-	学术德语	简直；渐渐		
 schnurstracks	-	课程与技术	直接地		
-sattsam	-	学术德语	早已充分地		
+sattsam	-	学术德语	早已充分地	sattsame|sattsamen|sattsamer|sattsames|sattsamem	
 seinerseits	-	学术德语	就他或它那方面		
 stracks	-	课程与技术	立刻；径直地，直接地		
 unbesehen	-	课程与技术	不经查看地		
 unverrichteter Dinge	-	课程与技术	白跑一趟，一事无成地		
 vollends	-	课程与技术	彻底地		
 weidlich	-	课程与技术	尽情地，大大地		
-wohlweislich	-	课程与技术	明智地（特意）		
+wohlweislich	-	课程与技术	明智地（特意）	wohlweisliche|wohlweislichen|wohlweislicher|wohlweisliches|wohlweislichem	
 ungeachtet dessen	-	学术德语	尽管如此		
 namens	-	课程与技术	以…名义；名叫		
 nebst	-	课程与技术	连同		
@@ -61159,7 +61159,7 @@ dreierlei	-	课程基础词汇	三种
 ehestens	-	课程基础词汇	最早（也要到……）；（奥地利）尽快		
 einesteils	-	学术德语	一方面		
 eingangs	-	学术德语	在开头		
-einhergehend	-	学术德语	随之而来的，伴随的		
+einhergehend	-	学术德语	随之而来的，伴随的	einhergehende|einhergehenden|einhergehender|einhergehendes|einhergehendem	
 einigermaßen	-	课程基础词汇	相当；勉强		
 einstmals	-	课程基础词汇	从前		
 ellenlang	-	课程基础词汇	极长		
@@ -61182,7 +61182,7 @@ längsseits	-	课程基础词汇	沿着侧面
 leichthin	-	课程基础词汇	随口地；轻率地，漫不经心地		
 mancherlei	-	课程基础词汇	种种		
 mitsamt	-	课程基础词汇	连同		
-mutmaßlich	-	学术德语	推测地		
+mutmaßlich	-	学术德语	推测地	mutmaßliche|mutmaßlichen|mutmaßlicher|mutmaßliches|mutmaßlichem	
 nächstens	-	课程基础词汇	不久		
 neuerlich	-	课程基础词汇	再次		
 nimmer	-	课程基础词汇	决不；（德国南部，奥地利，瑞士，口语）不再		
@@ -61204,7 +61204,7 @@ tagein	-	课程基础词汇	日日
 umhin	-	课程基础词汇	（nicht umhinkönnen 不得不）		
 umständehalber	-	课程基础词汇	因情况所致		
 unversehens	-	课程基础词汇	突然		
-unweigerlich	-	学术德语	必然地		
+unweigerlich	-	学术德语	必然地	unweigerliche|unweigerlichen|unweigerlicher|unweigerliches|unweigerlichem	
 unsereins	-	课程基础词汇	像我们这样的人		
 vollauf	-	课程基础词汇	完全充分地		
 vonnöten	-	课程基础词汇	有必要		
@@ -82215,8 +82215,8 @@ in Serie	-	电路理论	串联；批量
 in umgekehrter Reihenfolge	-	学术德语	顺序颠倒地		
 dem Wortlaut nach	-	学术德语	按字面		
 im Wortlaut	-	学术德语	原文		
-wortwörtlich	-	学术德语	逐字地		
-wortgetreu	-	学术德语	忠实原文地		
+wortwörtlich	-	学术德语	逐字地	wortwörtliche|wortwörtlichen|wortwörtlicher|wortwörtliches|wortwörtlichem	
+wortgetreu	-	学术德语	忠实原文地	wortgetreue|wortgetreuen|wortgetreuer|wortgetreues|wortgetreuem	
 überraschenderweise	-	学术德语	出人意料的是		
 erstaunlicherweise	-	学术德语	令人惊讶的是		
 bemerkenswerterweise	-	学术德语	值得注意的是		
@@ -102405,7 +102405,7 @@ durchwursteln	-	课程基础词汇	（口语）sich durchwursteln：凑合度过
 durchwählen	-	课程基础词汇	直拨（电话分机号码）	durchwähle|durchwählest|durchwählet|durchwählst|durchwählt|durchwählte|durchwählten|durchwähltest|durchwähltet|wähle durch|wählest durch|wählet durch|wählst durch|wählt durch|wählte durch|wählten durch|wähltest durch|wähltet durch|wählen durch|wähl durch|durchzuwählen|durchwählend|durchwählende|durchwählenden|durchwählender|durchwählendes|durchwählendem|durchgewählt|durchgewählte|durchgewählten|durchgewählter|durchgewähltes|durchgewähltem	
 durchwühlen	-	课程基础词汇	翻遍，乱翻，翻掘；sich durchwühlen：钻过，硬挤过去	durchwühle|durchwühlest|durchwühlet|durchwühlst|durchwühlt|durchwühlte|durchwühlten|durchwühltest|durchwühltet|wühle durch|wühlest durch|wühlet durch|wühlst durch|wühlt durch|wühlte durch|wühlten durch|wühltest durch|wühltet durch|wühlen durch|wühl durch|durchzuwühlen|durchwühlend|durchwühlende|durchwühlenden|durchwühlender|durchwühlendes|durchwühlendem|durchgewühlt|durchgewühlte|durchgewühlten|durchgewühlter|durchgewühltes|durchgewühltem|durchwühlter|durchwühltes|durchwühltem	
 durchzechen	-	课程基础词汇	通宵痛饮，纵酒度过	durchzeche|durchzechest|durchzechet|durchzechst|durchzecht|durchzechte|durchzechten|durchzechtest|durchzechtet|zeche durch|zechest durch|zechet durch|zechst durch|zecht durch|zechte durch|zechten durch|zechtest durch|zechtet durch|zechen durch|zech durch|durchzuzechen|durchzechend|durchzechende|durchzechenden|durchzechender|durchzechendes|durchzechendem|durchgezecht|durchgezechte|durchgezechten|durchgezechter|durchgezechtes|durchgezechtem|durchzechter|durchzechtes|durchzechtem	
-durchzeichnen	-	课程基础词汇	描图，透写，临摹	durchzeichne|durchzeichnest|durchzeichnet|durchzeichnete|durchzeichneten|durchzeichnetest|durchzeichnetet|durchzeichnst|durchzeichnt|durchzeichnte|durchzeichnten|durchzeichntest|durchzeichntet|zeichne durch|zeichnest durch|zeichnet durch|zeichnete durch|zeichneten durch|zeichnetest durch|zeichnetet durch|zeichnst durch|zeichnt durch|zeichnte durch|zeichnten durch|zeichntest durch|zeichntet durch|zeichnen durch|zeichn durch|durchzuzeichnen|durchzeichnend|durchzeichnende|durchzeichnenden|durchzeichnender|durchzeichnendes|durchzeichnendem|durchgezeichnet|durchgezeichnete|durchgezeichneten|durchgezeichneter|durchgezeichnetes|durchgezeichnetem	
+durchzeichnen	-	课程基础词汇	描图，透写，临摹	durchzeichne|durchzeichnest|durchzeichnet|durchzeichnete|durchzeichneten|durchzeichnetest|durchzeichnetet|zeichne durch|zeichnest durch|zeichnet durch|zeichnete durch|zeichneten durch|zeichnetest durch|zeichnetet durch|zeichnen durch|durchzuzeichnen|durchzeichnend|durchzeichnende|durchzeichnenden|durchzeichnender|durchzeichnendes|durchzeichnendem|durchgezeichnet|durchgezeichnete|durchgezeichneten|durchgezeichneter|durchgezeichnetes|durchgezeichnetem	
 durchziehen	-	课程基础词汇	穿过，拉过；（口语）贯彻到底，坚持完成；贯穿，遍布	durchziehe|durchziehest|durchziehet|durchziehst|durchzieht|durchzog|durchzogen|durchzogst|durchzogt|durchzöge|durchzögen|durchzögest|durchzöget|ziehe durch|ziehest durch|ziehet durch|ziehst durch|zieht durch|zog durch|zogen durch|zogst durch|zogt durch|zöge durch|zögen durch|zögest durch|zöget durch|ziehen durch|zieh durch|durchzuziehen|durchziehend|durchziehende|durchziehenden|durchziehender|durchziehendes|durchziehendem|durchgezogen|durchgezogene|durchgezogenen|durchgezogener|durchgezogenes|durchgezogenem	
 durchzwängen	-	课程基础词汇	硬挤进，强行塞过；sich durchzwängen：硬挤过去	durchzwänge|durchzwängest|durchzwänget|durchzwängst|durchzwängt|durchzwängte|durchzwängten|durchzwängtest|durchzwängtet|zwänge durch|zwängest durch|zwänget durch|zwängst durch|zwängt durch|zwängte durch|zwängten durch|zwängtest durch|zwängtet durch|zwängen durch|zwäng durch|durchzuzwängen|durchzwängend|durchzwängende|durchzwängenden|durchzwängender|durchzwängendes|durchzwängendem|durchgezwängt|durchgezwängte|durchgezwängten|durchgezwängter|durchgezwängtes|durchgezwängtem	
 dursten	-	课程基础词汇	口渴，干渴；dursten nach：渴望，渴求	durste|durstest|durstet|durstete|dursteten|durstetest|durstetet|durstend|durstende|durstenden|durstender|durstendes|durstendem|gedurstet|gedurstete|gedursteten|gedursteter|gedurstetes|gedurstetem	
@@ -103231,7 +103231,7 @@ mäßigen	-	课程基础词汇	缓和，节制，约束；sich mäßigen：克�
 möblieren	-	课程基础词汇	给……配备家具，布置家具	möbliere|möblierest|möblieret|möblierst|möbliert|möblierte|möblierten|möbliertest|möbliertet|möblierend|möblierende|möblierenden|möblierender|möblierendes|möblierendem|möblierter|möbliertes|möbliertem	
 mümmeln	-	课程基础词汇	（口语）慢慢咀嚼，小口啃食	mümmele|mümmelst|mümmelt|mümmelte|mümmelten|mümmeltest|mümmeltet|mümmle|mümmelnd|mümmelnde|mümmelnden|mümmelnder|mümmelndes|mümmelndem|gemümmelt|gemümmelte|gemümmelten|gemümmelter|gemümmeltes|gemümmeltem	
 münden	-	课程基础词汇	汇入，注入（河流等）；通向，通往；münden in：最终导致，归结为（+ 第四格）	münde|mündest|mündet|mündete|mündeten|mündetest|mündetet|mündend|mündende|mündenden|mündender|mündendes|mündendem|gemündet|gemündete|gemündeten|gemündeter|gemündetes|gemündetem	
-nachberechnen	-	课程基础词汇	复算，重新计算核对	nachberechne|nachberechnest|nachberechnet|nachberechnete|nachberechneten|nachberechnetest|nachberechnetet|nachberechnst|nachberechnt|nachberechnte|nachberechnten|nachberechntest|nachberechntet|berechne nach|berechnest nach|berechnet nach|berechnete nach|berechneten nach|berechnetest nach|berechnetet nach|berechnst nach|berechnt nach|berechnte nach|berechnten nach|berechntest nach|berechntet nach|berechnen nach|berechn nach|nachzuberechnen|nachberechnend|nachberechnende|nachberechnenden|nachberechnender|nachberechnendes|nachberechnendem|nachberechneter|nachberechnetes|nachberechnetem	
+nachberechnen	-	课程基础词汇	复算，重新计算核对	nachberechne|nachberechnest|nachberechnet|nachberechnete|nachberechneten|nachberechnetest|nachberechnetet|berechne nach|berechnest nach|berechnet nach|berechnete nach|berechneten nach|berechnetest nach|berechnetet nach|berechnen nach|nachzuberechnen|nachberechnend|nachberechnende|nachberechnenden|nachberechnender|nachberechnendes|nachberechnendem|nachberechneter|nachberechnetes|nachberechnetem	
 nachbleiben	-	课程基础词汇	（口语）放学后留堂；遗留，留下	nachbleibe|nachbleibest|nachbleibet|nachbleibst|nachbleibt|nachblieb|nachbliebe|nachblieben|nachbliebest|nachbliebet|nachbliebst|nachbliebt|bleibe nach|bleibest nach|bleibet nach|bleibst nach|bleibt nach|blieb nach|bliebe nach|blieben nach|bliebest nach|bliebet nach|bliebst nach|bliebt nach|bleiben nach|bleib nach|nachzubleiben|nachbleibend|nachbleibende|nachbleibenden|nachbleibender|nachbleibendes|nachbleibendem|nachgeblieben|nachgebliebene|nachgebliebenen|nachgebliebener|nachgebliebenes|nachgebliebenem	
 nachbleichen	-	课程基础词汇	再次漂白，补漂（及物）；继续褪色（不及物）	nachbleich|nachbleiche|nachbleichest|nachbleichet|nachbleichst|nachbleicht|nachbleichte|nachbleichten|nachbleichtest|nachbleichtet|nachblich|nachbliche|nachblichen|nachblichest|nachblichet|nachblichst|nachblicht|bleich nach|bleiche nach|bleichest nach|bleichet nach|bleichst nach|bleicht nach|bleichte nach|bleichten nach|bleichtest nach|bleichtet nach|blich nach|bliche nach|blichen nach|blichest nach|blichet nach|blichst nach|blicht nach|bleichen nach|nachzubleichen|nachbleichend|nachbleichende|nachbleichenden|nachbleichender|nachbleichendes|nachbleichendem|nachgebleicht|nachgebleichte|nachgebleichten|nachgebleichter|nachgebleichtes|nachgebleichtem|nachgeblichen|nachgeblichene|nachgeblichenen|nachgeblichener|nachgeblichenes|nachgeblichenem	
 nachbluten	-	课程基础词汇	再次出血，持续渗血	nachblute|nachblutest|nachblutet|nachblutete|nachbluteten|nachblutetest|nachblutetet|blute nach|blutest nach|blutet nach|blutete nach|bluteten nach|blutetest nach|blutetet nach|bluten nach|nachzubluten|nachblutend|nachblutende|nachblutenden|nachblutender|nachblutendes|nachblutendem|nachgeblutet|nachgeblutete|nachgebluteten|nachgebluteter|nachgeblutetes|nachgeblutetem	
@@ -104093,7 +104093,7 @@ zupfropfen	-	课程基础词汇	用塞子塞住，塞紧	zupfropfe|zupfropfest|z
 zuprosten	-	课程基础词汇	（+ 第三格）向……举杯敬酒，祝酒	zuproste|zuprostest|zuprostet|zuprostete|zuprosteten|zuprostetest|zuprostetet|proste zu|prostest zu|prostet zu|prostete zu|prosteten zu|prostetest zu|prostetet zu|prosten zu|zuzuprosten|zuprostend|zuprostende|zuprostenden|zuprostender|zuprostendes|zuprostendem|zugeprostet|zugeprostete|zugeprosteten|zugeprosteter|zugeprostetes|zugeprostetem	
 zuraten	-	课程基础词汇	（+ 第三格）劝告……这样做，建议，鼓励	zurat|zurate|zuratest|zuratet|zuriet|zuriete|zurieten|zurietest|zurietet|zurietst|zurät|zurätst|rat zu|rate zu|ratest zu|ratet zu|riet zu|riete zu|rieten zu|rietest zu|rietet zu|rietst zu|rät zu|rätst zu|raten zu|zuzuraten|zuratend|zuratende|zuratenden|zuratender|zuratendes|zuratendem|zugeraten|zugeratene|zugeratenen|zugeratener|zugeratenes|zugeratenem	
 zuraunen	-	课程基础词汇	（书面，+ 第三格）向……低声耳语，悄悄透露	zuraune|zuraunest|zuraunet|zuraunst|zuraunt|zuraunte|zuraunten|zurauntest|zurauntet|raune zu|raunest zu|raunet zu|raunst zu|raunt zu|raunte zu|raunten zu|rauntest zu|rauntet zu|raunen zu|raun zu|zuzuraunen|zuraunend|zuraunende|zuraunenden|zuraunender|zuraunendes|zuraunendem|zugeraunt|zugeraunte|zugeraunten|zugeraunter|zugerauntes|zugerauntem	
-zurechnen	-	课程基础词汇	（+ 第三格）归入，算作，计入；归因于，归功或归咎于	zurechne|zurechnest|zurechnet|zurechnete|zurechneten|zurechnetest|zurechnetet|zurechnst|zurechnt|zurechnte|zurechnten|zurechntest|zurechntet|rechne zu|rechnest zu|rechnet zu|rechnete zu|rechneten zu|rechnetest zu|rechnetet zu|rechnst zu|rechnt zu|rechnte zu|rechnten zu|rechntest zu|rechntet zu|rechnen zu|rechn zu|zuzurechnen|zurechnend|zurechnende|zurechnenden|zurechnender|zurechnendes|zurechnendem|zugerechnet|zugerechnete|zugerechneten|zugerechneter|zugerechnetes|zugerechnetem	
+zurechnen	-	课程基础词汇	（+ 第三格）归入，算作，计入；归因于，归功或归咎于	zurechne|zurechnest|zurechnet|zurechnete|zurechneten|zurechnetest|zurechnetet|rechne zu|rechnest zu|rechnet zu|rechnete zu|rechneten zu|rechnetest zu|rechnetet zu|rechnen zu|zuzurechnen|zurechnend|zurechnende|zurechnenden|zurechnender|zurechnendes|zurechnendem|zugerechnet|zugerechnete|zugerechneten|zugerechneter|zugerechnetes|zugerechnetem	
 zurechtkommen	-	课程基础词汇	适应，应付得来；zurechtkommen mit（+ 第三格）：处理得当，与……相处融洽	zurechtkam|zurechtkamen|zurechtkamst|zurechtkamt|zurechtkomm|zurechtkomme|zurechtkommest|zurechtkommet|zurechtkommst|zurechtkommt|zurechtkäme|zurechtkämen|zurechtkämest|zurechtkämet|kam zurecht|kamen zurecht|kamst zurecht|kamt zurecht|komm zurecht|komme zurecht|kommest zurecht|kommet zurecht|kommst zurecht|kommt zurecht|käme zurecht|kämen zurecht|kämest zurecht|kämet zurecht|kommen zurecht|zurechtzukommen|zurechtkommend|zurechtkommende|zurechtkommenden|zurechtkommender|zurechtkommendes|zurechtkommendem|zurechtgekommen|zurechtgekommene|zurechtgekommenen|zurechtgekommener|zurechtgekommenes|zurechtgekommenem	
 zurechtkriegen	-	课程基础词汇	（口语）弄好，修好，整理妥当；搞定，应付过去	zurechtkrieg|zurechtkriege|zurechtkriegest|zurechtkrieget|zurechtkriegst|zurechtkriegt|zurechtkriegte|zurechtkriegten|zurechtkriegtest|zurechtkriegtet|krieg zurecht|kriege zurecht|kriegest zurecht|krieget zurecht|kriegst zurecht|kriegt zurecht|kriegte zurecht|kriegten zurecht|kriegtest zurecht|kriegtet zurecht|kriegen zurecht|zurechtzukriegen|zurechtkriegend|zurechtkriegende|zurechtkriegenden|zurechtkriegender|zurechtkriegendes|zurechtkriegendem|zurechtgekriegt|zurechtgekriegte|zurechtgekriegten|zurechtgekriegter|zurechtgekriegtes|zurechtgekriegtem	
 zurechtmachen	-	课程基础词汇	准备好，整理妥当；sich zurechtmachen：梳洗打扮，装扮自己	zurechtmach|zurechtmache|zurechtmachest|zurechtmachet|zurechtmachst|zurechtmacht|zurechtmachte|zurechtmachten|zurechtmachtest|zurechtmachtet|mach zurecht|mache zurecht|machest zurecht|machet zurecht|machst zurecht|macht zurecht|machte zurecht|machten zurecht|machtest zurecht|machtet zurecht|machen zurecht|zurechtzumachen|zurechtmachend|zurechtmachende|zurechtmachenden|zurechtmachender|zurechtmachendes|zurechtmachendem|zurechtgemacht|zurechtgemachte|zurechtgemachten|zurechtgemachter|zurechtgemachtes|zurechtgemachtem	
@@ -104251,7 +104251,7 @@ zusammenpassen	-	课程基础词汇	相配，匹配，吻合；（人之间）�
 zusammenpferchen	-	课程基础词汇	把（人、动物）硬挤在狭小空间里，挤成一团	zusammenpferche|zusammenpferchest|zusammenpferchet|zusammenpferchst|zusammenpfercht|zusammenpferchte|zusammenpferchten|zusammenpferchtest|zusammenpferchtet|pferche zusammen|pferchest zusammen|pferchet zusammen|pferchst zusammen|pfercht zusammen|pferchte zusammen|pferchten zusammen|pferchtest zusammen|pferchtet zusammen|pferchen zusammen|pferch zusammen|zusammenzupferchen|zusammenpferchend|zusammenpferchende|zusammenpferchenden|zusammenpferchender|zusammenpferchendes|zusammenpferchendem|zusammengepfercht|zusammengepferchte|zusammengepferchten|zusammengepferchter|zusammengepferchtes|zusammengepferchtem	
 zusammenpressen	-	课程基础词汇	挤压，压缩，压紧；抿紧（嘴唇），紧咬（牙关）	zusammenpress|zusammenpresse|zusammenpressest|zusammenpresset|zusammenpresst|zusammenpresste|zusammenpressten|zusammenpresstest|zusammenpresstet|press zusammen|presse zusammen|pressest zusammen|presset zusammen|presst zusammen|presste zusammen|pressten zusammen|presstest zusammen|presstet zusammen|pressen zusammen|zusammenzupressen|zusammenpressend|zusammenpressende|zusammenpressenden|zusammenpressender|zusammenpressendes|zusammenpressendem|zusammengepresst|zusammengepresste|zusammengepressten|zusammengepresster|zusammengepresstes|zusammengepresstem	
 zusammenraffen	-	课程基础词汇	一把拢起，仓促抓起；捞取，搜刮；（口语）sich zusammenraffen：振作起来，打起精神	zusammenraffe|zusammenraffest|zusammenraffet|zusammenraffst|zusammenrafft|zusammenraffte|zusammenrafften|zusammenrafftest|zusammenrafftet|raffe zusammen|raffest zusammen|raffet zusammen|raffst zusammen|rafft zusammen|raffte zusammen|rafften zusammen|rafftest zusammen|rafftet zusammen|raffen zusammen|raff zusammen|zusammenzuraffen|zusammenraffend|zusammenraffende|zusammenraffenden|zusammenraffender|zusammenraffendes|zusammenraffendem|zusammengerafft|zusammengeraffte|zusammengerafften|zusammengeraffter|zusammengerafftes|zusammengerafftem	
-zusammenrechnen	-	课程基础词汇	加起来，合计，总计	zusammenrechne|zusammenrechnest|zusammenrechnet|zusammenrechnete|zusammenrechneten|zusammenrechnetest|zusammenrechnetet|zusammenrechnst|zusammenrechnt|zusammenrechnte|zusammenrechnten|zusammenrechntest|zusammenrechntet|rechne zusammen|rechnest zusammen|rechnet zusammen|rechnete zusammen|rechneten zusammen|rechnetest zusammen|rechnetet zusammen|rechnst zusammen|rechnt zusammen|rechnte zusammen|rechnten zusammen|rechntest zusammen|rechntet zusammen|rechnen zusammen|rechn zusammen|zusammenzurechnen|zusammenrechnend|zusammenrechnende|zusammenrechnenden|zusammenrechnender|zusammenrechnendes|zusammenrechnendem|zusammengerechnet|zusammengerechnete|zusammengerechneten|zusammengerechneter|zusammengerechnetes|zusammengerechnetem	
+zusammenrechnen	-	课程基础词汇	加起来，合计，总计	zusammenrechne|zusammenrechnest|zusammenrechnet|zusammenrechnete|zusammenrechneten|zusammenrechnetest|zusammenrechnetet|rechne zusammen|rechnest zusammen|rechnet zusammen|rechnete zusammen|rechneten zusammen|rechnetest zusammen|rechnetet zusammen|rechnen zusammen|zusammenzurechnen|zusammenrechnend|zusammenrechnende|zusammenrechnenden|zusammenrechnender|zusammenrechnendes|zusammenrechnendem|zusammengerechnet|zusammengerechnete|zusammengerechneten|zusammengerechneter|zusammengerechnetes|zusammengerechnetem	
 zusammenreihen	-	课程基础词汇	排成一排，串联在一起，列举	zusammenreihe|zusammenreihest|zusammenreihet|zusammenreihst|zusammenreiht|zusammenreihte|zusammenreihten|zusammenreihtest|zusammenreihtet|reihe zusammen|reihest zusammen|reihet zusammen|reihst zusammen|reiht zusammen|reihte zusammen|reihten zusammen|reihtest zusammen|reihtet zusammen|reihen zusammen|reih zusammen|zusammenzureihen|zusammenreihend|zusammenreihende|zusammenreihenden|zusammenreihender|zusammenreihendes|zusammenreihendem|zusammengereiht|zusammengereihte|zusammengereihten|zusammengereihter|zusammengereihtes|zusammengereihtem	
 zusammenreißen	-	课程基础词汇	（口语）sich zusammenreißen：克制自己，振作起来，打起精神	zusammenreiß|zusammenreiße|zusammenreißest|zusammenreißet|zusammenreißt|zusammenriss|zusammenrisse|zusammenrissen|zusammenrissest|zusammenrisset|zusammenrisst|reiß zusammen|reiße zusammen|reißest zusammen|reißet zusammen|reißt zusammen|riss zusammen|risse zusammen|rissen zusammen|rissest zusammen|risset zusammen|risst zusammen|reißen zusammen|zusammenzureißen|zusammenreißend|zusammenreißende|zusammenreißenden|zusammenreißender|zusammenreißendes|zusammenreißendem|zusammengerissen|zusammengerissene|zusammengerissenen|zusammengerissener|zusammengerissenes|zusammengerissenem	
 zusammenringeln	-	课程基础词汇	使盘卷起来，使蜷缩；sich zusammenringeln：盘成一圈，蜷缩起来	zusammenringele|zusammenringelst|zusammenringelt|zusammenringelte|zusammenringelten|zusammenringeltest|zusammenringeltet|zusammenringle|ringele zusammen|ringelst zusammen|ringelt zusammen|ringelte zusammen|ringelten zusammen|ringeltest zusammen|ringeltet zusammen|ringle zusammen|ringeln zusammen|zusammenzuringeln|zusammenringelnd|zusammenringelnde|zusammenringelnden|zusammenringelnder|zusammenringelndes|zusammenringelndem|zusammengeringelt|zusammengeringelte|zusammengeringelten|zusammengeringelter|zusammengeringeltes|zusammengeringeltem	
@@ -121081,7 +121081,7 @@ Bhikkhuni	Bhikkhunis	课程基础词汇	比丘尼		die
 Billetteur	Billetteure	课程基础词汇	（奥地利）检票员，领座员；（瑞士，旧）电车或火车的售票员	Billetteurs|Billetteuren	der
 Fügeteil	Fügeteile	课程基础词汇	（连接工艺）待连接件，被连接的工件	Fügeteils|Fügeteiles|Fügeteilen	das
 Juliusturm	-	课程基础词汇	（历史）国库储备金，财政盈余（原指柏林施潘道的尤利乌斯塔）	Juliusturmes|Juliusturms	der
-arrhythmisch	-	课程基础词汇	节奏不齐的，无节奏的；（医学）心律不齐的		
+arrhythmisch	-	课程基础词汇	节奏不齐的，无节奏的；（医学）心律不齐的	arrhythmische|arrhythmischen|arrhythmischer|arrhythmisches|arrhythmischem	
 Pullmankappe	Pullmankappen	课程基础词汇	（奥地利）贝雷帽，无檐软帽		die
 Reepschnur	Reepschnüre	课程基础词汇	（登山）辅助绳，细绳	Reepschnüren	die
 Raufhandel	Raufhändel	课程基础词汇	斗殴，打架	Raufhandels|Raufhändeln	der
@@ -122244,7 +122244,7 @@ unisex	-	课程基础词汇	中性的，男女通用的，不分性别的
 overdressed	-	课程基础词汇	穿着过于隆重的，打扮过头的		
 underdressed	-	课程基础词汇	穿着过于随意的，打扮不够正式的		
 baff	-	课程基础词汇	（口语）目瞪口呆的，惊呆的，愣住的		
-wohnhaft	-	课程基础词汇	（公文）居住在……的（wohnhaft in München：住在慕尼黑）		
+wohnhaft	-	课程基础词汇	（公文）居住在……的（wohnhaft in München：住在慕尼黑）	wohnhafte|wohnhaften|wohnhafter|wohnhaftes|wohnhaftem	
 piepegal	-	课程基础词汇	（口语）完全无所谓的，毫不关心的		
 knorke	-	课程基础词汇	（口语，地区）很棒的，极好的（多用于柏林等地）		
 baggy	-	课程基础词汇	（口语）宽松肥大的（多指裤子等衣物）		
@@ -127280,15 +127280,15 @@ familienversichert	-	课程基础词汇	随家属免费参保的	familienversich
 feuchtigkeitsspendend	-	课程基础词汇	保湿的	feuchtigkeitsspendende|feuchtigkeitsspendenden|feuchtigkeitsspendender|feuchtigkeitsspendendes|feuchtigkeitsspendendem	
 fiskalpolitisch	-	课程基础词汇	财政政策的	fiskalpolitische|fiskalpolitischen|fiskalpolitischer|fiskalpolitisches|fiskalpolitischem	
 geldpolitisch	-	课程基础词汇	货币政策的	geldpolitische|geldpolitischen|geldpolitischer|geldpolitisches|geldpolitischem	
-freiheitlich-demokratisch	-	课程基础词汇	自由民主的		
+freiheitlich-demokratisch	-	课程基础词汇	自由民主的	freiheitlich-demokratische|freiheitlich-demokratischen|freiheitlich-demokratischer|freiheitlich-demokratisches|freiheitlich-demokratischem	
 frühestmöglich	-	课程基础词汇	尽可能早的	frühestmögliche|frühestmöglichen|frühestmöglicher|frühestmögliches|frühestmöglichem	
 fünfadrig	-	电能技术	五芯的	fünfadrige|fünfadrigen|fünfadriger|fünfadriges|fünfadrigem	
 gendergerecht	-	课程基础词汇	性别平等的，性别中立的	gendergerechte|gendergerechten|gendergerechter|gendergerechtes|gendergerechtem	
 gentechnisch	-	课程基础词汇	基因技术的，转基因的	gentechnische|gentechnischen|gentechnischer|gentechnisches|gentechnischem	
 geopolitisch	-	课程基础词汇	地缘政治的	geopolitische|geopolitischen|geopolitischer|geopolitisches|geopolitischem	
 gleichschwebend	-	课程基础词汇	（音律）平均律的	gleichschwebende|gleichschwebenden|gleichschwebender|gleichschwebendes|gleichschwebendem	
-griechisch-orthodox	-	课程基础词汇	希腊正教的		
-römisch-katholisch	-	课程基础词汇	罗马天主教的		
+griechisch-orthodox	-	课程基础词汇	希腊正教的	griechisch-orthodoxe|griechisch-orthodoxen|griechisch-orthodoxer|griechisch-orthodoxes|griechisch-orthodoxem	
+römisch-katholisch	-	课程基础词汇	罗马天主教的	römisch-katholische|römisch-katholischen|römisch-katholischer|römisch-katholisches|römisch-katholischem	
 grundlagenorientiert	-	课程基础词汇	面向基础研究的	grundlagenorientierte|grundlagenorientierten|grundlagenorientierter|grundlagenorientiertes|grundlagenorientiertem	
 gutachterlich	-	课程基础词汇	鉴定的，专家评审的	gutachterliche|gutachterlichen|gutachterlicher|gutachterliches|gutachterlichem	
 haushaltsnah	-	课程基础词汇	与家政相关的	haushaltsnahe|haushaltsnahen|haushaltsnaher|haushaltsnahes|haushaltsnahem	
@@ -127333,9 +127333,9 @@ pasteurisiert	-	课程基础词汇	巴氏杀菌的	pasteurisierte|pasteurisierte
 präventiv	-	课程基础词汇	预防性的	präventive|präventiven|präventiver|präventives|präventivem	
 quasistetig	-	数学	准连续的	quasistetige|quasistetigen|quasistetiger|quasistetiges|quasistetigem	
 referenziell	-	计算机技术	参照的；（数据库）引用的	referenzielle|referenziellen|referenzieller|referenzielles|referenziellem	
-rot-grün	-	课程基础词汇	红绿相间的；（政治）社民党和绿党联合的		
-schwarz-grün	-	课程基础词汇	黑绿相间的；（政治）联盟党和绿党联合的		
-schwarz-rot	-	课程基础词汇	黑红相间的；（政治）联盟党和社民党联合的		
+rot-grün	-	课程基础词汇	红绿相间的；（政治）社民党和绿党联合的	rot-grüne|rot-grünen|rot-grüner|rot-grünes|rot-grünem	
+schwarz-grün	-	课程基础词汇	黑绿相间的；（政治）联盟党和绿党联合的	schwarz-grüne|schwarz-grünen|schwarz-grüner|schwarz-grünes|schwarz-grünem	
+schwarz-rot	-	课程基础词汇	黑红相间的；（政治）联盟党和社民党联合的	schwarz-rote|schwarz-roten|schwarz-roter|schwarz-rotes|schwarz-rotem	
 saisonal	-	课程基础词汇	季节性的	saisonale|saisonalen|saisonaler|saisonales|saisonalem	
 schlussgeglüht	-	材料科学	最终退火的	schlussgeglühte|schlussgeglühten|schlussgeglühter|schlussgeglühtes|schlussgeglühtem	
 schmelzflüssig	-	材料科学	熔融的	schmelzflüssige|schmelzflüssigen|schmelzflüssiger|schmelzflüssiges|schmelzflüssigem	
@@ -128565,10 +128565,10 @@ satellitengestützt	-	课程基础词汇	卫星辅助的，天基的	satelliteng
 funkgesteuert	-	课程基础词汇	无线电控制的，遥控的	funkgesteuerte|funkgesteuerten|funkgesteuerter|funkgesteuertes|funkgesteuertem	
 funkgestützt	-	课程基础词汇	无线电辅助的，基于无线的	funkgestützte|funkgestützten|funkgestützter|funkgestütztes|funkgestütztem	
 digitalgestützt	-	课程基础词汇	数字化辅助的	digitalgestützte|digitalgestützten|digitalgestützter|digitalgestütztes|digitalgestütztem	
-KI-gestützt	-	课程基础词汇	人工智能辅助的，AI辅助的		
-KI-basiert	-	课程基础词汇	基于人工智能的，AI驱动的		
-KI-gesteuert	-	课程基础词汇	人工智能控制的，AI驱动的		
-IT-gestützt	-	课程基础词汇	信息技术辅助的，IT辅助的		
+KI-gestützt	-	课程基础词汇	人工智能辅助的，AI辅助的	KI-gestützte|KI-gestützten|KI-gestützter|KI-gestütztes|KI-gestütztem	
+KI-basiert	-	课程基础词汇	基于人工智能的，AI驱动的	KI-basierte|KI-basierten|KI-basierter|KI-basiertes|KI-basiertem	
+KI-gesteuert	-	课程基础词汇	人工智能控制的，AI驱动的	KI-gesteuerte|KI-gesteuerten|KI-gesteuerter|KI-gesteuertes|KI-gesteuertem	
+IT-gestützt	-	课程基础词汇	信息技术辅助的，IT辅助的	IT-gestützte|IT-gestützten|IT-gestützter|IT-gestütztes|IT-gestütztem	
 softwarebasiert	-	课程基础词汇	基于软件的	softwarebasierte|softwarebasierten|softwarebasierter|softwarebasiertes|softwarebasiertem	
 softwaregestützt	-	课程基础词汇	软件辅助的	softwaregestützte|softwaregestützten|softwaregestützter|softwaregestütztes|softwaregestütztem	
 softwaregesteuert	-	课程基础词汇	软件控制的	softwaregesteuerte|softwaregesteuerten|softwaregesteuerter|softwaregesteuertes|softwaregesteuertem	
@@ -128577,7 +128577,7 @@ hardwaregestützt	-	课程基础词汇	硬件辅助的	hardwaregestützte|hardwa
 sensorgesteuert	-	课程基础词汇	传感器控制的，感应控制的	sensorgesteuerte|sensorgesteuerten|sensorgesteuerter|sensorgesteuertes|sensorgesteuertem	
 sensorgestützt	-	课程基础词汇	传感器辅助的	sensorgestützte|sensorgestützten|sensorgestützter|sensorgestütztes|sensorgestütztem	
 sensorbasiert	-	课程基础词汇	基于传感器的	sensorbasierte|sensorbasierten|sensorbasierter|sensorbasiertes|sensorbasiertem	
-App-gesteuert	-	课程基础词汇	由手机应用控制的，App控制的		
+App-gesteuert	-	课程基础词汇	由手机应用控制的，App控制的	App-gesteuerte|App-gesteuerten|App-gesteuerter|App-gesteuertes|App-gesteuertem	
 robotergestützt	-	课程基础词汇	机器人辅助的	robotergestützte|robotergestützten|robotergestützter|robotergestütztes|robotergestütztem	
 robotergesteuert	-	课程基础词汇	机器人控制的	robotergesteuerte|robotergesteuerten|robotergesteuerter|robotergesteuertes|robotergesteuertem	
 bewegungsgesteuert	-	课程基础词汇	运动感应控制的，动作控制的	bewegungsgesteuerte|bewegungsgesteuerten|bewegungsgesteuerter|bewegungsgesteuertes|bewegungsgesteuertem	
@@ -128597,7 +128597,7 @@ textbasiert	-	课程基础词汇	基于文本的，纯文本的	textbasierte|tex
 audiobasiert	-	课程基础词汇	基于音频的	audiobasierte|audiobasierten|audiobasierter|audiobasiertes|audiobasiertem	
 sprachbasiert	-	课程基础词汇	基于语音的；基于语言的	sprachbasierte|sprachbasierten|sprachbasierter|sprachbasiertes|sprachbasiertem	
 kameragestützt	-	课程基础词汇	摄像头辅助的，基于相机的	kameragestützte|kameragestützten|kameragestützter|kameragestütztes|kameragestütztem	
-GPS-gestützt	-	课程基础词汇	全球定位系统辅助的，GPS辅助的		
+GPS-gestützt	-	课程基础词汇	全球定位系统辅助的，GPS辅助的	GPS-gestützte|GPS-gestützten|GPS-gestützter|GPS-gestütztes|GPS-gestütztem	
 modellgestützt	-	课程基础词汇	基于模型的，模型辅助的	modellgestützte|modellgestützten|modellgestützter|modellgestütztes|modellgestütztem	
 datenbankbasiert	-	课程基础词汇	基于数据库的	datenbankbasierte|datenbankbasierten|datenbankbasierter|datenbankbasiertes|datenbankbasiertem	
 serverbasiert	-	课程基础词汇	基于服务器的	serverbasierte|serverbasierten|serverbasierter|serverbasiertes|serverbasiertem	
@@ -128614,21 +128614,21 @@ wasserstoffbasiert	-	课程基础词汇	基于氢能的，氢基的	wasserstoffb
 strombasiert	-	课程基础词汇	基于电力的；基于电流的	strombasierte|strombasierten|strombasierter|strombasiertes|strombasiertem	
 solarbasiert	-	课程基础词汇	基于太阳能的	solarbasierte|solarbasierten|solarbasierter|solarbasiertes|solarbasiertem	
 fossilbasiert	-	课程基础词汇	基于化石能源的	fossilbasierte|fossilbasierten|fossilbasierter|fossilbasiertes|fossilbasiertem	
-CAD-gestützt	-	课程基础词汇	计算机辅助设计的，CAD辅助的		
-CAM-gestützt	-	课程基础词汇	计算机辅助制造的，CAM辅助的		
-CNC-gesteuert	-	课程基础词汇	数控的，计算机数控的		
-SPS-gesteuert	-	课程基础词汇	可编程逻辑控制器控制的，PLC控制的		
-PC-gestützt	-	课程基础词汇	个人电脑辅助的，PC辅助的		
-EDV-gestützt	-	课程基础词汇	电子数据处理辅助的，计算机辅助的		
-LED-basiert	-	课程基础词汇	基于发光二极管的，基于LED的		
-LED-betrieben	-	课程基础词汇	采用LED发光的，LED驱动的		
-USB-betrieben	-	课程基础词汇	USB供电的		
-USB-gespeist	-	课程基础词汇	USB供电的，USB取电的		
-RFID-gestützt	-	课程基础词汇	射频识别辅助的，RFID辅助的		
-NFC-basiert	-	通信	基于近场通信的，基于NFC的		
-WLAN-gestützt	-	通信	无线局域网辅助的，WLAN辅助的		
-IP-basiert	-	通信	基于网际协议的，基于IP的		
-LTE-basiert	-	通信	基于LTE的		
+CAD-gestützt	-	课程基础词汇	计算机辅助设计的，CAD辅助的	CAD-gestützte|CAD-gestützten|CAD-gestützter|CAD-gestütztes|CAD-gestütztem	
+CAM-gestützt	-	课程基础词汇	计算机辅助制造的，CAM辅助的	CAM-gestützte|CAM-gestützten|CAM-gestützter|CAM-gestütztes|CAM-gestütztem	
+CNC-gesteuert	-	课程基础词汇	数控的，计算机数控的	CNC-gesteuerte|CNC-gesteuerten|CNC-gesteuerter|CNC-gesteuertes|CNC-gesteuertem	
+SPS-gesteuert	-	课程基础词汇	可编程逻辑控制器控制的，PLC控制的	SPS-gesteuerte|SPS-gesteuerten|SPS-gesteuerter|SPS-gesteuertes|SPS-gesteuertem	
+PC-gestützt	-	课程基础词汇	个人电脑辅助的，PC辅助的	PC-gestützte|PC-gestützten|PC-gestützter|PC-gestütztes|PC-gestütztem	
+EDV-gestützt	-	课程基础词汇	电子数据处理辅助的，计算机辅助的	EDV-gestützte|EDV-gestützten|EDV-gestützter|EDV-gestütztes|EDV-gestütztem	
+LED-basiert	-	课程基础词汇	基于发光二极管的，基于LED的	LED-basierte|LED-basierten|LED-basierter|LED-basiertes|LED-basiertem	
+LED-betrieben	-	课程基础词汇	采用LED发光的，LED驱动的	LED-betriebene|LED-betriebenen|LED-betriebener|LED-betriebenes|LED-betriebenem	
+USB-betrieben	-	课程基础词汇	USB供电的	USB-betriebene|USB-betriebenen|USB-betriebener|USB-betriebenes|USB-betriebenem	
+USB-gespeist	-	课程基础词汇	USB供电的，USB取电的	USB-gespeiste|USB-gespeisten|USB-gespeister|USB-gespeistes|USB-gespeistem	
+RFID-gestützt	-	课程基础词汇	射频识别辅助的，RFID辅助的	RFID-gestützte|RFID-gestützten|RFID-gestützter|RFID-gestütztes|RFID-gestütztem	
+NFC-basiert	-	通信	基于近场通信的，基于NFC的	NFC-basierte|NFC-basierten|NFC-basierter|NFC-basiertes|NFC-basiertem	
+WLAN-gestützt	-	通信	无线局域网辅助的，WLAN辅助的	WLAN-gestützte|WLAN-gestützten|WLAN-gestützter|WLAN-gestütztes|WLAN-gestütztem	
+IP-basiert	-	通信	基于网际协议的，基于IP的	IP-basierte|IP-basierten|IP-basierter|IP-basiertes|IP-basiertem	
+LTE-basiert	-	通信	基于LTE的	LTE-basierte|LTE-basierten|LTE-basierter|LTE-basiertes|LTE-basiertem	
 netzgestützt	-	课程基础词汇	联网的，网络辅助的；由电网支撑的	netzgestützte|netzgestützten|netzgestützter|netzgestütztes|netzgestütztem	
 netzwerkbasiert	-	课程基础词汇	基于网络的	netzwerkbasierte|netzwerkbasierten|netzwerkbasierter|netzwerkbasiertes|netzwerkbasiertem	
 temperaturgesteuert	-	课程基础词汇	温度控制的，温控的	temperaturgesteuerte|temperaturgesteuerten|temperaturgesteuerter|temperaturgesteuertes|temperaturgesteuertem	
@@ -128676,8 +128676,8 @@ papiergestützt	-	课程基础词汇	纸质的，基于纸张的	papiergestützt
 gerätegestützt	-	课程基础词汇	设备辅助的，借助仪器的	gerätegestützte|gerätegestützten|gerätegestützter|gerätegestütztes|gerätegestütztem	
 laborgestützt	-	课程基础词汇	实验室辅助的，依托实验室的	laborgestützte|laborgestützten|laborgestützter|laborgestütztes|laborgestütztem	
 prüfstandsgestützt	-	课程基础词汇	基于测试台的，台架试验辅助的	prüfstandsgestützte|prüfstandsgestützten|prüfstandsgestützter|prüfstandsgestütztes|prüfstandsgestütztem	
-Blockchain-basiert	-	计算机技术	基于区块链的		
-DNA-basiert	-	课程基础词汇	基于脱氧核糖核酸的，基于DNA的		
+Blockchain-basiert	-	计算机技术	基于区块链的	Blockchain-basierte|Blockchain-basierten|Blockchain-basierter|Blockchain-basiertes|Blockchain-basiertem	
+DNA-basiert	-	课程基础词汇	基于脱氧核糖核酸的，基于DNA的	DNA-basierte|DNA-basierten|DNA-basierter|DNA-basiertes|DNA-basiertem	
 theoriegestützt	-	学术德语	基于理论的，有理论依据的	theoriegestützte|theoriegestützten|theoriegestützter|theoriegestütztes|theoriegestütztem	
 empiriegestützt	-	学术德语	基于实证的，以经验数据为依据的	empiriegestützte|empiriegestützten|empiriegestützter|empiriegestütztes|empiriegestütztem	
 literaturgestützt	-	学术德语	基于文献的	literaturgestützte|literaturgestützten|literaturgestützter|literaturgestütztes|literaturgestütztem	
@@ -128691,9 +128691,9 @@ windgespeist	-	电能技术	风电馈电的，风力供电的	windgespeiste|wind
 speichergestützt	-	电能技术	储能支撑的，配备储能的	speichergestützte|speichergestützten|speichergestützter|speichergestütztes|speichergestütztem	
 gleichstromgespeist	-	电能技术	直流供电的，直流馈电的	gleichstromgespeiste|gleichstromgespeisten|gleichstromgespeister|gleichstromgespeistes|gleichstromgespeistem	
 drehstromgespeist	-	电能技术	三相交流供电的，三相馈电的	drehstromgespeiste|drehstromgespeisten|drehstromgespeister|drehstromgespeistes|drehstromgespeistem	
-PV-gespeist	-	电能技术	光伏供电的，光伏馈电的		
-AC-gespeist	-	电能技术	交流供电的，AC馈电的		
-DC-gespeist	-	电能技术	直流供电的，DC馈电的		
+PV-gespeist	-	电能技术	光伏供电的，光伏馈电的	PV-gespeiste|PV-gespeisten|PV-gespeister|PV-gespeistes|PV-gespeistem	
+AC-gespeist	-	电能技术	交流供电的，AC馈电的	AC-gespeiste|AC-gespeisten|AC-gespeister|AC-gespeistes|AC-gespeistem	
+DC-gespeist	-	电能技术	直流供电的，DC馈电的	DC-gespeiste|DC-gespeisten|DC-gespeister|DC-gespeistes|DC-gespeistem	
 umrichterbetrieben	-	电能技术	变频器驱动的，变流器供电的	umrichterbetriebene|umrichterbetriebenen|umrichterbetriebener|umrichterbetriebenes|umrichterbetriebenem	
 wechselrichtergespeist	-	电能技术	逆变器供电的，逆变器馈电的	wechselrichtergespeiste|wechselrichtergespeisten|wechselrichtergespeister|wechselrichtergespeistes|wechselrichtergespeistem	
 gleichrichtergespeist	-	电能技术	整流器供电的	gleichrichtergespeiste|gleichrichtergespeisten|gleichrichtergespeister|gleichrichtergespeistes|gleichrichtergespeistem	
@@ -128709,13 +128709,13 @@ hochspannungsgespeist	-	电能技术	高压供电的	hochspannungsgespeiste|hoch
 niederspannungsgespeist	-	电能技术	低压供电的	niederspannungsgespeiste|niederspannungsgespeisten|niederspannungsgespeister|niederspannungsgespeistes|niederspannungsgespeistem	
 thyristorgesteuert	-	电能技术	晶闸管控制的，可控硅控制的	thyristorgesteuerte|thyristorgesteuerten|thyristorgesteuerter|thyristorgesteuertes|thyristorgesteuertem	
 relaisgesteuert	-	电能技术	继电器控制的	relaisgesteuerte|relaisgesteuerten|relaisgesteuerter|relaisgesteuertes|relaisgesteuertem	
-IGBT-basiert	-	电能技术	基于绝缘栅双极晶体管的，基于IGBT的		
-SiC-basiert	-	电能技术	基于碳化硅的，碳化硅基的		
-GaN-basiert	-	电能技术	基于氮化镓的，氮化镓基的		
+IGBT-basiert	-	电能技术	基于绝缘栅双极晶体管的，基于IGBT的	IGBT-basierte|IGBT-basierten|IGBT-basierter|IGBT-basiertes|IGBT-basiertem	
+SiC-basiert	-	电能技术	基于碳化硅的，碳化硅基的	SiC-basierte|SiC-basierten|SiC-basierter|SiC-basiertes|SiC-basiertem	
+GaN-basiert	-	电能技术	基于氮化镓的，氮化镓基的	GaN-basierte|GaN-basierten|GaN-basierter|GaN-basiertes|GaN-basiertem	
 ventilgeregelt	-	电能技术	阀控的，带调节阀的	ventilgeregelte|ventilgeregelten|ventilgeregelter|ventilgeregeltes|ventilgeregeltem	
-PID-geregelt	-	课程基础词汇	比例积分微分调节的，PID闭环控制的		
-PWM-gesteuert	-	课程基础词汇	脉宽调制控制的，PWM控制的		
-PWM-geregelt	-	课程基础词汇	脉宽调制调节的，PWM闭环控制的		
+PID-geregelt	-	课程基础词汇	比例积分微分调节的，PID闭环控制的	PID-geregelte|PID-geregelten|PID-geregelter|PID-geregeltes|PID-geregeltem	
+PWM-gesteuert	-	课程基础词汇	脉宽调制控制的，PWM控制的	PWM-gesteuerte|PWM-gesteuerten|PWM-gesteuerter|PWM-gesteuertes|PWM-gesteuertem	
+PWM-geregelt	-	课程基础词汇	脉宽调制调节的，PWM闭环控制的	PWM-geregelte|PWM-geregelten|PWM-geregelter|PWM-geregeltes|PWM-geregeltem	
 kaskadengeregelt	-	课程基础词汇	串级控制的，级联调节的	kaskadengeregelte|kaskadengeregelten|kaskadengeregelter|kaskadengeregeltes|kaskadengeregeltem	
 durchflussgeregelt	-	课程基础词汇	流量调节的，恒流量的	durchflussgeregelte|durchflussgeregelten|durchflussgeregelter|durchflussgeregeltes|durchflussgeregeltem	
 füllstandsgeregelt	-	课程基础词汇	液位调节的，料位闭环控制的	füllstandsgeregelte|füllstandsgeregelten|füllstandsgeregelter|füllstandsgeregeltes|füllstandsgeregeltem	
@@ -128734,13 +128734,13 @@ busgespeist	-	课程基础词汇	总线供电的，总线取电的	busgespeiste|
 schleifengespeist	-	测量技术	环路供电的，两线制回路供电的	schleifengespeiste|schleifengespeisten|schleifengespeister|schleifengespeistes|schleifengespeistem	
 mikrocontrollerbasiert	-	计算机技术	基于微控制器的，基于单片机的	mikrocontrollerbasierte|mikrocontrollerbasierten|mikrocontrollerbasierter|mikrocontrollerbasiertes|mikrocontrollerbasiertem	
 mikroprozessorgesteuert	-	计算机技术	微处理器控制的	mikroprozessorgesteuerte|mikroprozessorgesteuerten|mikroprozessorgesteuerter|mikroprozessorgesteuertes|mikroprozessorgesteuertem	
-FPGA-basiert	-	计算机技术	基于现场可编程门阵列的，基于FPGA的		
-ASIC-basiert	-	计算机技术	基于专用集成电路的，基于ASIC的		
-DSP-basiert	-	计算机技术	基于数字信号处理器的，基于DSP的		
-CMOS-basiert	-	课程基础词汇	基于互补金属氧化物半导体的，基于CMOS的		
-MEMS-basiert	-	课程基础词汇	基于微机电系统的，基于MEMS的		
-CPU-basiert	-	计算机技术	基于中央处理器的，基于CPU的		
-GPU-basiert	-	计算机技术	基于图形处理器的，基于GPU的		
+FPGA-basiert	-	计算机技术	基于现场可编程门阵列的，基于FPGA的	FPGA-basierte|FPGA-basierten|FPGA-basierter|FPGA-basiertes|FPGA-basiertem	
+ASIC-basiert	-	计算机技术	基于专用集成电路的，基于ASIC的	ASIC-basierte|ASIC-basierten|ASIC-basierter|ASIC-basiertes|ASIC-basiertem	
+DSP-basiert	-	计算机技术	基于数字信号处理器的，基于DSP的	DSP-basierte|DSP-basierten|DSP-basierter|DSP-basiertes|DSP-basiertem	
+CMOS-basiert	-	课程基础词汇	基于互补金属氧化物半导体的，基于CMOS的	CMOS-basierte|CMOS-basierten|CMOS-basierter|CMOS-basiertes|CMOS-basiertem	
+MEMS-basiert	-	课程基础词汇	基于微机电系统的，基于MEMS的	MEMS-basierte|MEMS-basierten|MEMS-basierter|MEMS-basiertes|MEMS-basiertem	
+CPU-basiert	-	计算机技术	基于中央处理器的，基于CPU的	CPU-basierte|CPU-basierten|CPU-basierter|CPU-basiertes|CPU-basiertem	
+GPU-basiert	-	计算机技术	基于图形处理器的，基于GPU的	GPU-basierte|GPU-basierten|GPU-basierter|GPU-basiertes|GPU-basiertem	
 objektbasiert	-	计算机技术	基于对象的	objektbasierte|objektbasierten|objektbasierter|objektbasiertes|objektbasiertem	
 agentenbasiert	-	计算机技术	基于智能体的，基于代理的	agentenbasierte|agentenbasierten|agentenbasierter|agentenbasiertes|agentenbasiertem	
 tokenbasiert	-	计算机技术	基于令牌的	tokenbasierte|tokenbasierten|tokenbasierter|tokenbasiertes|tokenbasiertem	
@@ -128751,21 +128751,21 @@ pixelbasiert	-	计算机技术	基于像素的	pixelbasierte|pixelbasierten|pixe
 merkmalsbasiert	-	计算机技术	基于特征的	merkmalsbasierte|merkmalsbasierten|merkmalsbasierter|merkmalsbasiertes|merkmalsbasiertem	
 modulbasiert	-	课程基础词汇	基于模块的，模块化的	modulbasierte|modulbasierten|modulbasierter|modulbasiertes|modulbasiertem	
 komponentenbasiert	-	编程	基于组件的	komponentenbasierte|komponentenbasierten|komponentenbasierter|komponentenbasiertes|komponentenbasiertem	
-XML-basiert	-	编程	基于XML的		
-JSON-basiert	-	编程	基于JSON的		
-SQL-basiert	-	编程	基于SQL的		
-API-basiert	-	编程	基于应用程序接口的，基于API的		
-REST-basiert	-	编程	基于REST的		
-CLI-basiert	-	编程	基于命令行的		
+XML-basiert	-	编程	基于XML的	XML-basierte|XML-basierten|XML-basierter|XML-basiertes|XML-basiertem	
+JSON-basiert	-	编程	基于JSON的	JSON-basierte|JSON-basierten|JSON-basierter|JSON-basiertes|JSON-basiertem	
+SQL-basiert	-	编程	基于SQL的	SQL-basierte|SQL-basierten|SQL-basierter|SQL-basiertes|SQL-basiertem	
+API-basiert	-	编程	基于应用程序接口的，基于API的	API-basierte|API-basierten|API-basierter|API-basiertes|API-basiertem	
+REST-basiert	-	编程	基于REST的	REST-basierte|REST-basierten|REST-basierter|REST-basiertes|REST-basiertem	
+CLI-basiert	-	编程	基于命令行的	CLI-basierte|CLI-basierten|CLI-basierter|CLI-basiertes|CLI-basiertem	
 skriptgesteuert	-	编程	脚本控制的，脚本驱动的	skriptgesteuerte|skriptgesteuerten|skriptgesteuerter|skriptgesteuertes|skriptgesteuertem	
 paketbasiert	-	通信	基于数据包的，分组的	paketbasierte|paketbasierten|paketbasierter|paketbasiertes|paketbasiertem	
 protokollbasiert	-	通信	基于协议的	protokollbasierte|protokollbasierten|protokollbasierter|protokollbasiertes|protokollbasiertem	
-TCP-basiert	-	通信	基于TCP的		
-HTTP-basiert	-	通信	基于HTTP的		
-OFDM-basiert	-	通信	基于正交频分复用的，基于OFDM的		
-MIMO-basiert	-	通信	基于多输入多输出的，基于MIMO的		
-PoE-betrieben	-	通信	以太网供电的，PoE供电的		
-PoE-gespeist	-	通信	以太网供电的，PoE取电的		
+TCP-basiert	-	通信	基于TCP的	TCP-basierte|TCP-basierten|TCP-basierter|TCP-basiertes|TCP-basiertem	
+HTTP-basiert	-	通信	基于HTTP的	HTTP-basierte|HTTP-basierten|HTTP-basierter|HTTP-basiertes|HTTP-basiertem	
+OFDM-basiert	-	通信	基于正交频分复用的，基于OFDM的	OFDM-basierte|OFDM-basierten|OFDM-basierter|OFDM-basiertes|OFDM-basiertem	
+MIMO-basiert	-	通信	基于多输入多输出的，基于MIMO的	MIMO-basierte|MIMO-basierten|MIMO-basierter|MIMO-basiertes|MIMO-basiertem	
+PoE-betrieben	-	通信	以太网供电的，PoE供电的	PoE-betriebene|PoE-betriebenen|PoE-betriebener|PoE-betriebenes|PoE-betriebenem	
+PoE-gespeist	-	通信	以太网供电的，PoE取电的	PoE-gespeiste|PoE-gespeisten|PoE-gespeister|PoE-gespeistes|PoE-gespeistem	
 ferngespeist	-	通信	远端供电的，远程馈电的	ferngespeiste|ferngespeisten|ferngespeister|ferngespeistes|ferngespeistem	
 mittengespeist	-	通信	中点馈电的，中心馈电的	mittengespeiste|mittengespeisten|mittengespeister|mittengespeistes|mittengespeistem	
 endgespeist	-	通信	端馈的，端部馈电的	endgespeiste|endgespeisten|endgespeister|endgespeistes|endgespeistem	
@@ -128780,12 +128780,12 @@ graphenbasiert	-	课程基础词汇	基于石墨烯的，石墨烯基的；基�
 polymerbasiert	-	材料科学	基于聚合物的，高分子基的	polymerbasierte|polymerbasierten|polymerbasierter|polymerbasiertes|polymerbasiertem	
 quantenbasiert	-	物理	基于量子的	quantenbasierte|quantenbasierten|quantenbasierter|quantenbasiertes|quantenbasiertem	
 mikrowellengestützt	-	物理	微波辅助的	mikrowellengestützte|mikrowellengestützten|mikrowellengestützter|mikrowellengestütztes|mikrowellengestütztem	
-MRT-gestützt	-	医学技术	磁共振成像引导的，磁共振辅助的		
-CT-gestützt	-	医学技术	CT引导的，计算机断层扫描辅助的		
-EEG-gestützt	-	医学技术	脑电图辅助的，脑电引导的		
-EKG-gestützt	-	医学技术	心电图辅助的，心电引导的		
+MRT-gestützt	-	医学技术	磁共振成像引导的，磁共振辅助的	MRT-gestützte|MRT-gestützten|MRT-gestützter|MRT-gestütztes|MRT-gestütztem	
+CT-gestützt	-	医学技术	CT引导的，计算机断层扫描辅助的	CT-gestützte|CT-gestützten|CT-gestützter|CT-gestütztes|CT-gestütztem	
+EEG-gestützt	-	医学技术	脑电图辅助的，脑电引导的	EEG-gestützte|EEG-gestützten|EEG-gestützter|EEG-gestütztes|EEG-gestütztem	
+EKG-gestützt	-	医学技术	心电图辅助的，心电引导的	EKG-gestützte|EKG-gestützten|EKG-gestützter|EKG-gestütztes|EKG-gestütztem	
 matrixbasiert	-	数学	基于矩阵的	matrixbasierte|matrixbasierten|matrixbasierter|matrixbasiertes|matrixbasiertem	
-FEM-basiert	-	工程力学	基于有限元法的，基于FEM的		
+FEM-basiert	-	工程力学	基于有限元法的，基于FEM的	FEM-basierte|FEM-basierten|FEM-basierter|FEM-basiertes|FEM-basiertem	
 schwellwertbasiert	-	课程基础词汇	基于阈值的	schwellwertbasierte|schwellwertbasierten|schwellwertbasierter|schwellwertbasiertes|schwellwertbasiertem	
 phasenbasiert	-	课程基础词汇	基于相位的	phasenbasierte|phasenbasierten|phasenbasierter|phasenbasiertes|phasenbasiertem	
 spektralbasiert	-	课程基础词汇	基于频谱的，基于光谱的	spektralbasierte|spektralbasierten|spektralbasierter|spektralbasiertes|spektralbasiertem	
@@ -129190,13 +129190,13 @@ wesensmäßig	-	课程基础词汇	本质上的，固有的	wesensmäßige|wesen
 werksmäßig	-	课程基础词汇	出厂的，原厂配置的	werksmäßige|werksmäßigen|werksmäßiger|werksmäßiges|werksmäßigem	
 versuchsmäßig	-	课程基础词汇	实验性的，试验性的	versuchsmäßige|versuchsmäßigen|versuchsmäßiger|versuchsmäßiges|versuchsmäßigem	
 feldmäßig	-	课程基础词汇	野外的，现场简易条件的	feldmäßige|feldmäßigen|feldmäßiger|feldmäßiges|feldmäßigem	
-EU-konform	-	课程基础词汇	符合欧盟法规标准的		
-DSGVO-konform	-	课程基础词汇	符合欧盟通用数据保护条例的		
-ISO-konform	-	课程基础词汇	符合国际标准化组织标准的		
-CE-konform	-	课程基础词汇	符合欧盟CE标志要求的		
-RoHS-konform	-	课程基础词汇	符合有害物质限制指令的		
-DIN-gerecht	-	课程基础词汇	符合德国工业标准的		
-VDE-gerecht	-	电能技术	符合德国电气工程师协会规范的		
+EU-konform	-	课程基础词汇	符合欧盟法规标准的	EU-konforme|EU-konformen|EU-konformer|EU-konformes|EU-konformem	
+DSGVO-konform	-	课程基础词汇	符合欧盟通用数据保护条例的	DSGVO-konforme|DSGVO-konformen|DSGVO-konformer|DSGVO-konformes|DSGVO-konformem	
+ISO-konform	-	课程基础词汇	符合国际标准化组织标准的	ISO-konforme|ISO-konformen|ISO-konformer|ISO-konformes|ISO-konformem	
+CE-konform	-	课程基础词汇	符合欧盟CE标志要求的	CE-konforme|CE-konformen|CE-konformer|CE-konformes|CE-konformem	
+RoHS-konform	-	课程基础词汇	符合有害物质限制指令的	RoHS-konforme|RoHS-konformen|RoHS-konformer|RoHS-konformes|RoHS-konformem	
+DIN-gerecht	-	课程基础词汇	符合德国工业标准的	DIN-gerechte|DIN-gerechten|DIN-gerechter|DIN-gerechtes|DIN-gerechtem	
+VDE-gerecht	-	电能技术	符合德国电气工程师协会规范的	VDE-gerechte|VDE-gerechten|VDE-gerechter|VDE-gerechtes|VDE-gerechtem	
 netzkonform	-	电能技术	符合电网运行规范的，电网友好的	netzkonforme|netzkonformen|netzkonformer|netzkonformes|netzkonformem	
 wartungsgerecht	-	课程基础词汇	便于维护的，易检修的	wartungsgerechte|wartungsgerechten|wartungsgerechter|wartungsgerechtes|wartungsgerechtem	
 reparaturgerecht	-	课程基础词汇	便于修理的	reparaturgerechte|reparaturgerechten|reparaturgerechter|reparaturgerechtes|reparaturgerechtem	
@@ -129319,8 +129319,8 @@ fugendicht	-	课程基础词汇	接缝密封的，无缝隙渗漏的	fugendichte
 rostbeständig	-	课程基础词汇	耐锈蚀的，防锈的	rostbeständige|rostbeständigen|rostbeständiger|rostbeständiges|rostbeständigem	
 korrosionsempfindlich	-	课程基础词汇	易腐蚀的，对腐蚀敏感的	korrosionsempfindliche|korrosionsempfindlichen|korrosionsempfindlicher|korrosionsempfindliches|korrosionsempfindlichem	
 chlorbeständig	-	课程基础词汇	耐氯的，耐氯水腐蚀的	chlorbeständige|chlorbeständigen|chlorbeständiger|chlorbeständiges|chlorbeständigem	
-UV-resistent	-	课程基础词汇	抗紫外线的，耐紫外线的		
-UV-empfindlich	-	课程基础词汇	对紫外线敏感的		
+UV-resistent	-	课程基础词汇	抗紫外线的，耐紫外线的	UV-resistente|UV-resistenten|UV-resistenter|UV-resistentes|UV-resistentem	
+UV-empfindlich	-	课程基础词汇	对紫外线敏感的	UV-empfindliche|UV-empfindlichen|UV-empfindlicher|UV-empfindliches|UV-empfindlichem	
 explosionssicher	-	课程基础词汇	防爆的	explosionssichere|explosionssicheren|explosionssicherer|explosionssicheres|explosionssicherem	
 verwechslungssicher	-	课程基础词汇	防插错接错的，防混淆的	verwechslungssichere|verwechslungssicheren|verwechslungssicherer|verwechslungssicheres|verwechslungssicherem	
 erschütterungsempfindlich	-	课程基础词汇	怕振动的，对震动敏感的	erschütterungsempfindliche|erschütterungsempfindlichen|erschütterungsempfindlicher|erschütterungsempfindliches|erschütterungsempfindlichem	
@@ -129391,11 +129391,11 @@ birnenförmig	-	课程基础词汇	梨形的	birnenförmige|birnenförmigen|birn
 tropfenförmig	-	课程基础词汇	水滴形的，泪滴状的	tropfenförmige|tropfenförmigen|tropfenförmiger|tropfenförmiges|tropfenförmigem	
 zickzackförmig	-	课程基础词汇	之字形的，曲折的	zickzackförmige|zickzackförmigen|zickzackförmiger|zickzackförmiges|zickzackförmigem	
 pyramidenförmig	-	课程基础词汇	金字塔形的，棱锥形的	pyramidenförmige|pyramidenförmigen|pyramidenförmiger|pyramidenförmiges|pyramidenförmigem	
-T-förmig	-	课程基础词汇	T形的		
-U-förmig	-	课程基础词汇	U形的		
-L-förmig	-	课程基础词汇	L形的		
-V-förmig	-	课程基础词汇	V形的		
-Y-förmig	-	课程基础词汇	Y形的		
+T-förmig	-	课程基础词汇	T形的	T-förmige|T-förmigen|T-förmiger|T-förmiges|T-förmigem	
+U-förmig	-	课程基础词汇	U形的	U-förmige|U-förmigen|U-förmiger|U-förmiges|U-förmigem	
+L-förmig	-	课程基础词汇	L形的	L-förmige|L-förmigen|L-förmiger|L-förmiges|L-förmigem	
+V-förmig	-	课程基础词汇	V形的	V-förmige|V-förmigen|V-förmiger|V-förmiges|V-förmigem	
+Y-förmig	-	课程基础词汇	Y形的	Y-förmige|Y-förmigen|Y-förmiger|Y-förmiges|Y-förmigem	
 hautfarben	-	课程基础词汇	肤色的，肉色的	hautfarbene|hautfarbenen|hautfarbener|hautfarbenes|hautfarbenem	
 cremefarben	-	课程基础词汇	奶油色的，米白色的	cremefarbene|cremefarbenen|cremefarbener|cremefarbenes|cremefarbenem	
 rosafarben	-	课程基础词汇	粉红色的	rosafarbene|rosafarbenen|rosafarbener|rosafarbenes|rosafarbenem	
@@ -144217,7 +144217,7 @@ hinterlüften	-	课程基础词汇	（技术）背部通风，留出通风夹层
 hinterfüttern	-	课程基础词汇	衬垫，填充背衬；用颜色或底纹衬底	hinterfüttere|hinterfütterst|hinterfüttert|hinterfütterte|hinterfütterten|hinterfüttertest|hinterfüttertet|hinterfütternd|hinterfütternde|hinterfütternden|hinterfütternder|hinterfütterndes|hinterfütterndem|hinterfütterter|hinterfüttertes|hinterfüttertem	
 mitentscheiden	-	课程基础词汇	参与决策，共同决定	mitentscheid|mitentscheide|mitentscheidest|mitentscheidet|mitentschied|mitentschiede|mitentschiedest|mitentschiedet|mitentschiedst|entscheid mit|entscheide mit|entscheidest mit|entscheidet mit|entschied mit|entschiede mit|entschiedest mit|entschiedet mit|entschiedst mit|entscheiden mit|mitzuentscheiden|mitentscheidend|mitentscheidende|mitentscheidenden|mitentscheidender|mitentscheidendes|mitentscheidendem|mitentschieden|mitentschiedene|mitentschiedenen|mitentschiedener|mitentschiedenes|mitentschiedenem	
 mitversorgen	-	课程基础词汇	一并供应，连带供养或供电	mitversorg|mitversorge|mitversorgest|mitversorget|mitversorgst|mitversorgt|mitversorgte|mitversorgten|mitversorgtest|mitversorgtet|versorg mit|versorge mit|versorgest mit|versorget mit|versorgst mit|versorgt mit|versorgte mit|versorgten mit|versorgtest mit|versorgtet mit|versorgen mit|mitzuversorgen|mitversorgend|mitversorgende|mitversorgenden|mitversorgender|mitversorgendes|mitversorgendem|mitversorgter|mitversorgtes|mitversorgtem	
-mitunterzeichnen	-	课程基础词汇	共同签署，联署	mitunterzeichne|mitunterzeichnest|mitunterzeichnet|mitunterzeichnetest|mitunterzeichnetet|mitunterzeichnst|mitunterzeichnt|mitunterzeichnte|mitunterzeichnten|mitunterzeichntest|mitunterzeichntet|unterzeichne mit|unterzeichnest mit|unterzeichnet mit|unterzeichnetest mit|unterzeichnetet mit|unterzeichnst mit|unterzeichnt mit|unterzeichnte mit|unterzeichnten mit|unterzeichntest mit|unterzeichntet mit|unterzeichnen mit|unterzeichn mit|mitzuunterzeichnen|mitunterzeichnend|mitunterzeichnende|mitunterzeichnenden|mitunterzeichnender|mitunterzeichnendes|mitunterzeichnendem|mitunterzeichnete|mitunterzeichneten|mitunterzeichneter|mitunterzeichnetes|mitunterzeichnetem	
+mitunterzeichnen	-	课程基础词汇	共同签署，联署	mitunterzeichne|mitunterzeichnest|mitunterzeichnet|mitunterzeichnetest|mitunterzeichnetet|unterzeichne mit|unterzeichnest mit|unterzeichnet mit|unterzeichnetest mit|unterzeichnetet mit|unterzeichnen mit|mitzuunterzeichnen|mitunterzeichnend|mitunterzeichnende|mitunterzeichnenden|mitunterzeichnender|mitunterzeichnendes|mitunterzeichnendem|mitunterzeichnete|mitunterzeichneten|mitunterzeichneter|mitunterzeichnetes|mitunterzeichnetem	
 nachhören	-	课程基础词汇	询问核实，重新收听（节目、留言）	nachhör|nachhöre|nachhörest|nachhöret|nachhörst|nachhört|nachhörte|nachhörten|nachhörtest|nachhörtet|hör nach|höre nach|hörest nach|höret nach|hörst nach|hört nach|hörte nach|hörten nach|hörtest nach|hörtet nach|hören nach|nachzuhören|nachhörend|nachhörende|nachhörenden|nachhörender|nachhörendes|nachhörendem|nachgehört|nachgehörte|nachgehörten|nachgehörter|nachgehörtes|nachgehörtem	
 zuschicken	-	课程基础词汇	寄送，发给（+ 第三格）	zuschick|zuschicke|zuschickest|zuschicket|zuschickst|zuschickt|zuschickte|zuschickten|zuschicktest|zuschicktet|schick zu|schicke zu|schickest zu|schicket zu|schickst zu|schickt zu|schickte zu|schickten zu|schicktest zu|schicktet zu|schicken zu|zuzuschicken|zuschickend|zuschickende|zuschickenden|zuschickender|zuschickendes|zuschickendem|zugeschickt|zugeschickte|zugeschickten|zugeschickter|zugeschicktes|zugeschicktem	
 zunicken	-	课程基础词汇	向……点头示意（+ 第三格）	zunick|zunicke|zunickest|zunicket|zunickst|zunickt|zunickte|zunickten|zunicktest|zunicktet|nick zu|nicke zu|nickest zu|nicket zu|nickst zu|nickt zu|nickte zu|nickten zu|nicktest zu|nicktet zu|nicken zu|zuzunicken|zunickend|zunickende|zunickenden|zunickender|zunickendes|zunickendem|zugenickt|zugenickte|zugenickten|zugenickter|zugenicktes|zugenicktem	
@@ -144241,7 +144241,7 @@ festlöten	-	课程基础词汇	焊牢，焊接固定	festlöte|festlötest|fest
 freiliegen	-	课程基础词汇	裸露在外，显露无遗（电缆、地基）	freilag|freilagen|freilagst|freilagt|freilieg|freiliege|freiliegest|freilieget|freiliegst|freiliegt|freiläge|freilägen|freilägest|freiläget|lag frei|lagen frei|lagst frei|lagt frei|lieg frei|liege frei|liegest frei|lieget frei|liegst frei|liegt frei|läge frei|lägen frei|lägest frei|läget frei|liegen frei|freizuliegen|freiliegend|freiliegende|freiliegenden|freiliegender|freiliegendes|freiliegendem|freigelegen|freigelegene|freigelegenen|freigelegener|freigelegenes|freigelegenem	
 freilaufen	-	课程基础词汇	空转，自由运转（机械）；sich freilaufen：跑出空位	freilaufe|freilaufest|freilaufet|freilauft|freilief|freiliefe|freiliefen|freiliefest|freiliefet|freiliefst|freilieft|freiläufst|freiläuft|laufe frei|laufest frei|laufet frei|lauft frei|lief frei|liefe frei|liefen frei|liefest frei|liefet frei|liefst frei|lieft frei|läufst frei|läuft frei|laufen frei|lauf frei|freizulaufen|freilaufend|freilaufende|freilaufenden|freilaufender|freilaufendes|freilaufendem|freigelaufen|freigelaufene|freigelaufenen|freigelaufener|freigelaufenes|freigelaufenem	
 freiblasen	-	课程基础词汇	吹通，吹净（管道、鼻腔）	freiblas|freiblase|freiblasest|freiblaset|freiblast|freiblies|freibliese|freibliesen|freibliesest|freiblieset|freibliest|freibläst|blas frei|blase frei|blasest frei|blaset frei|blast frei|blies frei|bliese frei|bliesen frei|bliesest frei|blieset frei|bliest frei|bläst frei|blasen frei|freizublasen|freiblasend|freiblasende|freiblasenden|freiblasender|freiblasendes|freiblasendem|freigeblasen|freigeblasene|freigeblasenen|freigeblasener|freigeblasenes|freigeblasenem	
-freizeichnen	-	课程基础词汇	免除责任，豁免；批准签发，签署放行	freizeichne|freizeichnest|freizeichnet|freizeichnete|freizeichneten|freizeichnetest|freizeichnetet|freizeichnst|freizeichnt|freizeichnte|freizeichnten|freizeichntest|freizeichntet|zeichne frei|zeichnest frei|zeichnet frei|zeichnete frei|zeichneten frei|zeichnetest frei|zeichnetet frei|zeichnst frei|zeichnt frei|zeichnte frei|zeichnten frei|zeichntest frei|zeichntet frei|zeichnen frei|zeichn frei|freizuzeichnen|freizeichnend|freizeichnende|freizeichnenden|freizeichnender|freizeichnendes|freizeichnendem|freigezeichnet|freigezeichnete|freigezeichneten|freigezeichneter|freigezeichnetes|freigezeichnetem	
+freizeichnen	-	课程基础词汇	免除责任，豁免；批准签发，签署放行	freizeichne|freizeichnest|freizeichnet|freizeichnete|freizeichneten|freizeichnetest|freizeichnetet|zeichne frei|zeichnest frei|zeichnet frei|zeichnete frei|zeichneten frei|zeichnetest frei|zeichnetet frei|zeichnen frei|freizuzeichnen|freizeichnend|freizeichnende|freizeichnenden|freizeichnender|freizeichnendes|freizeichnendem|freigezeichnet|freigezeichnete|freigezeichneten|freigezeichneter|freigezeichnetes|freigezeichnetem	
 zuklemmen	-	课程基础词汇	夹紧，掐住，闭塞	zuklemm|zuklemme|zuklemmest|zuklemmet|zuklemmst|zuklemmt|zuklemmte|zuklemmten|zuklemmtest|zuklemmtet|klemm zu|klemme zu|klemmest zu|klemmet zu|klemmst zu|klemmt zu|klemmte zu|klemmten zu|klemmtest zu|klemmtet zu|klemmen zu|zuzuklemmen|zuklemmend|zuklemmende|zuklemmenden|zuklemmender|zuklemmendes|zuklemmendem|zugeklemmt|zugeklemmte|zugeklemmten|zugeklemmter|zugeklemmtes|zugeklemmtem	
 zuschweißen	-	课程基础词汇	焊死，焊接封闭	zuschweiß|zuschweiße|zuschweißest|zuschweißet|zuschweißt|zuschweißte|zuschweißten|zuschweißtest|zuschweißtet|schweiß zu|schweiße zu|schweißest zu|schweißet zu|schweißt zu|schweißte zu|schweißten zu|schweißtest zu|schweißtet zu|schweißen zu|zuzuschweißen|zuschweißend|zuschweißende|zuschweißenden|zuschweißender|zuschweißendes|zuschweißendem|zugeschweißt|zugeschweißte|zugeschweißten|zugeschweißter|zugeschweißtes|zugeschweißtem	
 vorkühlen	-	课程基础词汇	预冷	vorkühl|vorkühle|vorkühlest|vorkühlet|vorkühlst|vorkühlt|vorkühlte|vorkühlten|vorkühltest|vorkühltet|kühl vor|kühle vor|kühlest vor|kühlet vor|kühlst vor|kühlt vor|kühlte vor|kühlten vor|kühltest vor|kühltet vor|kühlen vor|vorzukühlen|vorkühlend|vorkühlende|vorkühlenden|vorkühlender|vorkühlendes|vorkühlendem|vorgekühlt|vorgekühlte|vorgekühlten|vorgekühlter|vorgekühltes|vorgekühltem	
